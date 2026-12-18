@@ -1,0 +1,5 @@
+# First Codex session prompt
+
+Bạn là Senior Rust/Windows Engineer. Đọc AGENTS.md, CONTEXT.md, README.md, Cargo.toml, src/main.rs, start.sh, stop.sh và git status/diff của workspace hiện tại. Đây là Personal VPN Manager v0.1.1, không phải dự án SGR_EVS. Giữ Rust + egui + WSL2 + OpenVPN + Tinyproxy; không Docker, không thay đổi routing toàn Windows.
+
+Thực hiện P0 trước: audit baseline, kiểm tra môi trường và blocker Cargo TLS SEC_E_UNTRUSTED_ROOT, chạy các kiểm tra build/test có thể thực hiện an toàn. Không tắt SSL verification, không tự cài CA, không đọc/đưa secrets vào output, không áp firewall live. Báo cáo evidence theo file/symbol, phân biệt verified/not verified, lỗi compile thực tế và rủi ro thiết kế. Đề xuất minimal changes cho P1 (connection state, health checks, notification), P2 (lifecycle/credentials), P3 (kill switch). Dừng ở báo cáo audit và đề xuất trước khi sửa application code hoặc network settings. Cập nhật CONTEXT.md với kết quả thực tế và next action. Không commit/push.
