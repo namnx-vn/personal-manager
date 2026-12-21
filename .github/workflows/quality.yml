@@ -1,0 +1,36 @@
+name: Quality gates
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - name: Architecture validation
+        shell: pwsh
+        run: |
+          ./scripts/architecture/check_architecture.ps1
+          ./tests/architecture/test_architecture.ps1
+      - name: Cargo format
+        run: cargo fmt --all -- --check
+      - name: Cargo clippy
+        run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      - name: Cargo test
+        run: cargo test --workspace --locked
+      - name: Application build
+        run: cargo build --release --locked
+      - name: Dependency security audit
+        shell: pwsh
+        run: |
+          cargo install cargo-audit --locked
+          cargo audit

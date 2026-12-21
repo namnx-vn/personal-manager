@@ -1,0 +1,46 @@
+{
+  "sources": [
+    {
+      "id": "SRC-USER",
+      "kind": "user-requirement",
+      "locator": "Conversation: Personal Manager concept and request for implementation plan",
+      "version": "2026-12-18",
+      "status": "verified",
+      "notes": "User yêu cầu plan và design; module chi tiết là đề xuất chưa duyệt."
+    },
+    {
+      "id": "SRC-BASE",
+      "kind": "design",
+      "locator": "User screenshot Personal Manager Settings in conversation",
+      "version": "2026-12-18",
+      "status": "snapshot",
+      "notes": "Quan sát UI tĩnh; không đóng gói ảnh có thông tin cá nhân."
+    },
+    {
+      "id": "SRC-REPO",
+      "kind": "repository",
+      "locator": "F:/out/personal-manager (local checkout; plan files currently under docs/Personal_Manager_Plan/)",
+      "version": "342e532f2e9242a9336e7deed623cbfa08796349c576be946fe73eec556b4fea; branch master; local origin/master at same revision",
+      "status": "verified",
+      "notes": "Static source audit completed on 2026-12-18. Working tree already had modified AGENTS.md, CONTEXT.md, README.md and src/main.rs plus untracked docs/. Findings describe this working tree; no build, tests, Windows runtime or VPN operation was run."
+    },
+    {
+      "id": "SRC-DESIGN",
+      "kind": "design",
+      "locator": "Generated static HTML concepts in design/original/personal-os",
+      "version": "0.1",
+      "status": "proposed",
+      "notes": "Thiết kế mới, không phải screenshot runtime."
+    }
+  ],
+  "anchors": [
+    {"id":"ANCHOR-001","source":"SRC-REPO","path":"Cargo.toml","symbol":"[package], [dependencies]","location":"Cargo.toml:1-9","status":"verified","notes":"Rust 2021; eframe 0.31; keyring 3 windows-native; serde, serde_json and zeroize."},
+    {"id":"ANCHOR-002","source":"SRC-REPO","path":"src/main.rs","symbol":"Config, path, entry, App::save","location":"src/main.rs:12-40,63-120","status":"verified","notes":"JSON settings path and Windows Credential Manager adapter; password is not a Config field."},
+    {"id":"ANCHOR-003","source":"SRC-REPO","path":"src/main.rs","symbol":"wsl, Event, App::connect, App::stop","location":"src/main.rs:41-78,122-175,202-222","status":"verified","notes":"WSL root subprocess; child stdio and in-process mpsc events; source behavior only, not runtime verified."},
+    {"id":"ANCHOR-004","source":"SRC-REPO","path":"src/main.rs","symbol":"App::check, App::show_vpn_page","location":"src/main.rs:176-200,364-453","status":"verified","notes":"Checks tun0 IPv4, Tinyproxy service and loopback TCP port 8888; no internal route probe."},
+    {"id":"ANCHOR-005","source":"SRC-REPO","path":"start.sh","symbol":"credential lifecycle, OpenVPN/Tinyproxy start","location":"start.sh:1-29","status":"verified","notes":"Temporary auth file cleanup; Tinyproxy starts before tunnel readiness; no kill switch."},
+    {"id":"ANCHOR-006","source":"SRC-REPO","path":"src/main.rs","symbol":"App::open_chrome_dev, App::show_chrome_page","location":"src/main.rs:224-232,455-497","status":"verified","notes":"One fixed Chrome Dev launcher with --disable-web-security and C:\\chrome-dev profile; no profile registry or proxy verification."},
+    {"id":"ANCHOR-007","source":"SRC-REPO","path":"src/main.rs","symbol":"Page, set_theme, UI helpers, page renderers, eframe::App::update, main","location":"src/main.rs:51-78,234-362,364-575,576-652","status":"verified","notes":"Three existing pages: VPN, Chrome Dev and Settings; no Dashboard page or feature registry."},
+    {"id":"ANCHOR-008","source":"SRC-REPO","path":"stop.sh","symbol":"managed OpenVPN PID stop","location":"stop.sh:1-7","status":"verified","notes":"Validates PID text and checks /proc/<pid>/comm before sending TERM."}
+  ]
+}

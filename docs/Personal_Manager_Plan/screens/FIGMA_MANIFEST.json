@@ -1,0 +1,222 @@
+[
+  {
+    "id": "SCR-01",
+    "navigation": "Sidebar → Overview",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-02",
+    "navigation": "Sidebar → Settings",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-03",
+    "navigation": "Sidebar → Network",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-04",
+    "navigation": "Sidebar → Proxy health",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-05",
+    "navigation": "Sidebar → Browsers",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-06",
+    "navigation": "Sidebar → Projects",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-07",
+    "navigation": "Sidebar → Commands",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-08",
+    "navigation": "Sidebar → Scripts",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-09",
+    "navigation": "Sidebar → Git",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-10",
+    "navigation": "Sidebar → System",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-11",
+    "navigation": "Sidebar → Toolbox",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-12",
+    "navigation": "Sidebar → AI Agents",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-13",
+    "navigation": "Sidebar → Agent Context",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-14",
+    "navigation": "Sidebar → Automation",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-15",
+    "navigation": "Sidebar → Work Modes",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-16",
+    "navigation": "Sidebar → Knowledge",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-17",
+    "navigation": "Sidebar → API Requests",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-18",
+    "navigation": "Sidebar → Tasks",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-19",
+    "navigation": "Sidebar → Files",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-20",
+    "navigation": "Sidebar → Finance",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-21",
+    "navigation": "Sidebar → Vault",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  },
+  {
+    "id": "SCR-22",
+    "navigation": "Sidebar → Release checks",
+    "baseline": "NOT_VERIFIED — current screen source unavailable.",
+    "design_gate": "DEC-DESIGN: approve concept and failure state.",
+    "asset_path": "N/A",
+    "source_ids": [
+      "SRC-DESIGN"
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "workspace_members": ["personal-manager-id"],
+  "packages": [
+    {
+      "id": "personal-manager-id",
+      "name": "personal-manager",
+      "dependencies": [
+        {"name": "eframe"},
+        {"name": "keyring"},
+        {"name": "serde"},
+        {"name": "serde_json"},
+        {"name": "zeroize"},
+        {"name": "unapproved-shell-helper"}
+      ]
+    }
+  ]
+}

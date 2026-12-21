@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "baseline_version": "1.0",
+  "approval_status": "approved_by_user",
+  "approval_evidence": "User instruction on 2026-12-18: implement the full architecture prompt after discovery and architecture approval gate.",
+  "architecture_style": "modular_monolith",
+  "workspace": {
+    "root_manifest": "Cargo.toml",
+    "package_names": ["personal-manager"],
+    "allow_unlisted_packages": false,
+    "allowed_direct_dependencies": ["eframe", "keyring", "serde", "serde_json", "zeroize"]
+  },
+  "required_documentation": [
+    "AGENTS.md",
+    "docs/architecture/ARCHITECTURE.md",
+    "docs/architecture/ARCHITECTURE_RULES.md",
+    "docs/architecture/PROJECT_STRUCTURE.md",
+    "docs/architecture/MODULE_BOUNDARIES.md",
+    "docs/architecture/DEPENDENCY_RULES.md",
+    "docs/architecture/RUST_CODING_STANDARDS.md",
+    "docs/architecture/MODULE_CREATION_GUIDE.md",
+    "docs/architecture/SECURITY_RULES.md",
+    "docs/architecture/TESTING_STRATEGY.md",
+    "docs/architecture/DEFINITION_OF_DONE.md",
+    "docs/architecture/ARCHITECTURE_BASELINE.json",
+    "docs/adr/README.md",
+    "src/features/network/README.md"
+  ],
+  "required_module_instructions": [
+    "src/app/AGENTS.md",
+    "src/features/network/AGENTS.md",
+    "src/features/browser/AGENTS.md",
+    "src/platform/AGENTS.md"
+  ],
+  "module_ownership": [
+    {"name": "desktop-app", "path": "src/app", "layer": "interface-composition"},
+    {"name": "core", "path": "src/core", "layer": "shared-primitive"},
+    {"name": "network", "path": "src/features/network", "layer": "feature"},
+    {"name": "browser", "path": "src/features/browser.rs", "layer": "feature"},
+    {"name": "platform", "path": "src/platform", "layer": "infrastructure"},
+    {"name": "settings", "path": "src/settings", "layer": "infrastructure"},
+    {"name": "security", "path": "src/security", "layer": "infrastructure"}
+  ],
+  "dependency_policy": {
+    "source_boundary_checks": [
+      {"path": "src/features/network/domain.rs", "forbidden_import_prefixes": ["crate::", "eframe::", "keyring::", "serde::", "std::process"]},
+      {"path": "src/platform", "forbidden_import_prefixes": ["crate::app", "crate::features"]}
+    ]
+  },
+  "approved_exceptions": [],
+  "not_automatically_enforced": [
+    "Semantic Rust module dependency analysis within the single Cargo package; Rust privacy and code review enforce these edges.",
+    "Windows/WSL VPN, proxy, Chrome, and end-to-end network behavior.",
+    "Branch protection and repository permissions."
+  ]
+}
