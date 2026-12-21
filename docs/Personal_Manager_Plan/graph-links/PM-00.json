@@ -1,0 +1,8 @@
+{
+  "task": "PM-00",
+  "snapshot": "NOT_AVAILABLE — no project graph provider was used; anchors below are static source references.",
+  "root": "repository",
+  "status": "NOT_VERIFIED",
+  "anchors": ["ANCHOR-001","ANCHOR-002","ANCHOR-003","ANCHOR-004","ANCHOR-005","ANCHOR-006","ANCHOR-007","ANCHOR-008"],
+  "verify": "Static source paths and symbols are recorded in SOURCE_INDEX.json and plan-spec.json; no graph-derived dependency or write scope is claimed."
+}

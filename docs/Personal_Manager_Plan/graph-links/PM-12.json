@@ -1,0 +1,8 @@
+{
+  "task": "PM-12",
+  "snapshot": "NOT_VERIFIED — không có graph Personal Manager.",
+  "root": "repository",
+  "status": "NOT_VERIFIED",
+  "anchors": [],
+  "verify": "Check actual HEAD and source; no invented paths."
+}

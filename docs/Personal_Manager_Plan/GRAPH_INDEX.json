@@ -1,0 +1,28 @@
+{
+  "snapshot": "NOT_VERIFIED — không có graph Personal Manager.",
+  "tasks": {
+    "PM-00": "graph-links/PM-00.json",
+    "PM-01": "graph-links/PM-01.json",
+    "PM-02": "graph-links/PM-02.json",
+    "PM-03": "graph-links/PM-03.json",
+    "PM-04": "graph-links/PM-04.json",
+    "PM-05": "graph-links/PM-05.json",
+    "PM-06": "graph-links/PM-06.json",
+    "PM-07": "graph-links/PM-07.json",
+    "PM-08": "graph-links/PM-08.json",
+    "PM-09": "graph-links/PM-09.json",
+    "PM-10": "graph-links/PM-10.json",
+    "PM-11": "graph-links/PM-11.json",
+    "PM-12": "graph-links/PM-12.json",
+    "PM-13": "graph-links/PM-13.json",
+    "PM-14": "graph-links/PM-14.json",
+    "PM-15": "graph-links/PM-15.json",
+    "PM-16": "graph-links/PM-16.json",
+    "PM-17": "graph-links/PM-17.json",
+    "PM-18": "graph-links/PM-18.json",
+    "PM-19": "graph-links/PM-19.json",
+    "PM-20": "graph-links/PM-20.json",
+    "PM-21": "graph-links/PM-21.json",
+    "PM-22": "graph-links/PM-22.json"
+  }
+}

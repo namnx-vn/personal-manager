@@ -1,0 +1,5383 @@
+{
+  "schema_version": "2.3",
+  "policy": "Static concepts, not approved; visual runtime NOT_RUN.",
+  "assets": [
+    {
+      "id": "AS-PERSONAL-OS-0001",
+      "path": "design/original/personal-os/01.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "7d4809e322b1537cd03fbc638c66e7ad50015c421ea4db5882f260070940656f",
+      "bytes": 1856,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Overview",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Overview"
+          },
+          {
+            "level": 2,
+            "text": "System status"
+          },
+          {
+            "level": 2,
+            "text": "Quick actions"
+          },
+          {
+            "level": 2,
+            "text": "Recent projects"
+          },
+          {
+            "level": 2,
+            "text": "Activity"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Refresh status",
+            "disabled": true
+          },
+          {
+            "text": "Start work",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Shell & Dashboard · Static concept, 1440 × 900 target viewport",
+          "Refresh status",
+          "Start work",
+          "System status",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Quick actions",
+          "Recent projects",
+          "Activity",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0002",
+      "path": "design/original/personal-os/02.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "e231f8a47e452e2a230bb09a13277c37f9dc10a8436041f8ac8f21a42e383892",
+      "bytes": 1863,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Settings",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Settings"
+          },
+          {
+            "level": 2,
+            "text": "WSL profile"
+          },
+          {
+            "level": 2,
+            "text": "Credential reference"
+          },
+          {
+            "level": 2,
+            "text": "Theme"
+          },
+          {
+            "level": 2,
+            "text": "Auto connect"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Save settings",
+            "disabled": true
+          },
+          {
+            "text": "Delete saved password",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Secure Settings · Static concept, 1440 × 900 target viewport",
+          "Save settings",
+          "Delete saved password",
+          "WSL profile",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Credential reference",
+          "Theme",
+          "Auto connect",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0003",
+      "path": "design/original/personal-os/03.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "c21ab8b1764c003d3e0b05c0d56925c23dcad1348923185d476264bb434c634d",
+      "bytes": 1754,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Network",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Network"
+          },
+          {
+            "level": 2,
+            "text": "VPN profiles"
+          },
+          {
+            "level": 2,
+            "text": "Tunnel status"
+          },
+          {
+            "level": 2,
+            "text": "Connection log"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Connect",
+            "disabled": true
+          },
+          {
+            "text": "Disconnect",
+            "disabled": true
+          },
+          {
+            "text": "Reconnect",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "VPN lifecycle · Static concept, 1440 × 900 target viewport",
+          "Connect",
+          "Disconnect",
+          "Reconnect",
+          "VPN profiles",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Tunnel status",
+          "Connection log",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0004",
+      "path": "design/original/personal-os/04.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "2912a52178108d6a0bfa5412c2224cc1bedb1f35d981c51a03df3439fd6a6c58",
+      "bytes": 1858,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Proxy health",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Proxy health"
+          },
+          {
+            "level": 2,
+            "text": "Local port"
+          },
+          {
+            "level": 2,
+            "text": "DNS"
+          },
+          {
+            "level": 2,
+            "text": "Tunnel route"
+          },
+          {
+            "level": 2,
+            "text": "Health history"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Run diagnostics",
+            "disabled": true
+          },
+          {
+            "text": "Restart proxy",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Proxy diagnostics · Static concept, 1440 × 900 target viewport",
+          "Run diagnostics",
+          "Restart proxy",
+          "Local port",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "DNS",
+          "Tunnel route",
+          "Health history",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0005",
+      "path": "design/original/personal-os/05.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "dd90718ca3bf8f2aca33cbdcbadccb37c738cf4f72e16a71ef58555a52263785",
+      "bytes": 1722,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Browsers",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Browsers"
+          },
+          {
+            "level": 2,
+            "text": "Normal profile"
+          },
+          {
+            "level": 2,
+            "text": "Dev profile"
+          },
+          {
+            "level": 2,
+            "text": "VPN profile"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Launch",
+            "disabled": true
+          },
+          {
+            "text": "Edit profile",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Browser profiles · Static concept, 1440 × 900 target viewport",
+          "Launch",
+          "Edit profile",
+          "Normal profile",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Dev profile",
+          "VPN profile",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0006",
+      "path": "design/original/personal-os/06.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "c124a33bce3b5e9b3eb2235d21a27402aa0b8c47b3f499dd303294ea38a32dde",
+      "bytes": 1742,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Projects",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Projects"
+          },
+          {
+            "level": 2,
+            "text": "Project folders"
+          },
+          {
+            "level": 2,
+            "text": "Repository links"
+          },
+          {
+            "level": 2,
+            "text": "Environment links"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Add project",
+            "disabled": true
+          },
+          {
+            "text": "Open workspace",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Project workspace · Static concept, 1440 × 900 target viewport",
+          "Add project",
+          "Open workspace",
+          "Project folders",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Repository links",
+          "Environment links",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0007",
+      "path": "design/original/personal-os/07.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "5cde5c93f777b6ecc1091e3d522670ca5b76b80bb18e5ef953782cf97be06f7d",
+      "bytes": 1732,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Commands",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Commands"
+          },
+          {
+            "level": 2,
+            "text": "Search commands"
+          },
+          {
+            "level": 2,
+            "text": "Recent commands"
+          },
+          {
+            "level": 2,
+            "text": "Keyboard shortcuts"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Search",
+            "disabled": true
+          },
+          {
+            "text": "Run command",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Command palette · Static concept, 1440 × 900 target viewport",
+          "Search",
+          "Run command",
+          "Search commands",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Recent commands",
+          "Keyboard shortcuts",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0008",
+      "path": "design/original/personal-os/08.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "3adfa9f322608a69d3846f5191ad182d30cd13c5f0b6222118a304406a8fe4eb",
+      "bytes": 1718,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Scripts",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Scripts"
+          },
+          {
+            "level": 2,
+            "text": "Script catalog"
+          },
+          {
+            "level": 2,
+            "text": "Arguments"
+          },
+          {
+            "level": 2,
+            "text": "Execution output"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Run script",
+            "disabled": true
+          },
+          {
+            "text": "Cancel",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Script runner · Static concept, 1440 × 900 target viewport",
+          "Run script",
+          "Cancel",
+          "Script catalog",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Arguments",
+          "Execution output",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0009",
+      "path": "design/original/personal-os/09.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "418980719fe5710c0af533e3e84b0e9434a2e6d11a0fe6731dd56f76f18b43aa",
+      "bytes": 1734,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Git",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Git"
+          },
+          {
+            "level": 2,
+            "text": "Repositories"
+          },
+          {
+            "level": 2,
+            "text": "Branch status"
+          },
+          {
+            "level": 2,
+            "text": "Working tree"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Fetch",
+            "disabled": true
+          },
+          {
+            "text": "View diff",
+            "disabled": true
+          },
+          {
+            "text": "Pull",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Git manager · Static concept, 1440 × 900 target viewport",
+          "Fetch",
+          "View diff",
+          "Pull",
+          "Repositories",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Branch status",
+          "Working tree",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0010",
+      "path": "design/original/personal-os/10.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "beff8f957f1a464b27adcd9b7b63e1932b72c84009dac123764ccc31a01cb340",
+      "bytes": 1827,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "System",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "System"
+          },
+          {
+            "level": 2,
+            "text": "CPU and RAM"
+          },
+          {
+            "level": 2,
+            "text": "Disk"
+          },
+          {
+            "level": 2,
+            "text": "Ports"
+          },
+          {
+            "level": 2,
+            "text": "WSL services"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Refresh",
+            "disabled": true
+          },
+          {
+            "text": "Inspect port",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "System monitor · Static concept, 1440 × 900 target viewport",
+          "Refresh",
+          "Inspect port",
+          "CPU and RAM",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Disk",
+          "Ports",
+          "WSL services",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0011",
+      "path": "design/original/personal-os/11.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "677e1547d10fc1fc4004136244a863e177359e671a0410bce5af4d3ffd9f08b0",
+      "bytes": 2191,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Toolbox",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Toolbox"
+          },
+          {
+            "level": 2,
+            "text": "JSON formatter"
+          },
+          {
+            "level": 2,
+            "text": "Base64"
+          },
+          {
+            "level": 2,
+            "text": "JWT decoder"
+          },
+          {
+            "level": 2,
+            "text": "UUID"
+          },
+          {
+            "level": 2,
+            "text": "Regex"
+          },
+          {
+            "level": 2,
+            "text": "Hash"
+          },
+          {
+            "level": 2,
+            "text": "Diff"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Transform",
+            "disabled": true
+          },
+          {
+            "text": "Copy result",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Developer toolbox · Static concept, 1440 × 900 target viewport",
+          "Transform",
+          "Copy result",
+          "JSON formatter",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Base64",
+          "JWT decoder",
+          "UUID",
+          "Regex",
+          "Hash",
+          "Diff",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0012",
+      "path": "design/original/personal-os/12.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "2e8484e620c915cafa98c9933adc54017982746c388264bc208a4fc226383282",
+      "bytes": 1740,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "AI Agents",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "AI Agents"
+          },
+          {
+            "level": 2,
+            "text": "Agent profiles"
+          },
+          {
+            "level": 2,
+            "text": "CLI availability"
+          },
+          {
+            "level": 2,
+            "text": "Active sessions"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Launch agent",
+            "disabled": true
+          },
+          {
+            "text": "Stop session",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "AI agent launcher · Static concept, 1440 × 900 target viewport",
+          "Launch agent",
+          "Stop session",
+          "Agent profiles",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "CLI availability",
+          "Active sessions",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0013",
+      "path": "design/original/personal-os/13.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "cf52c4d30a13e6444db81ba232d3b1d3960b8622c67ccda61c571d7050e7337b",
+      "bytes": 1869,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Agent Context",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Agent Context"
+          },
+          {
+            "level": 2,
+            "text": "Session metadata"
+          },
+          {
+            "level": 2,
+            "text": "Handoffs"
+          },
+          {
+            "level": 2,
+            "text": "Prompt library"
+          },
+          {
+            "level": 2,
+            "text": "Skills and MCP"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Create handoff",
+            "disabled": true
+          },
+          {
+            "text": "Export context",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Agent context · Static concept, 1440 × 900 target viewport",
+          "Create handoff",
+          "Export context",
+          "Session metadata",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Handoffs",
+          "Prompt library",
+          "Skills and MCP",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0014",
+      "path": "design/original/personal-os/14.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "cb7510cc0b9a38c9eb256beafc2c861daf5912b6087e88dd6cb3afe3b61df6f0",
+      "bytes": 1729,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Automation",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Automation"
+          },
+          {
+            "level": 2,
+            "text": "Workflows"
+          },
+          {
+            "level": 2,
+            "text": "Triggers"
+          },
+          {
+            "level": 2,
+            "text": "Execution history"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Run workflow",
+            "disabled": true
+          },
+          {
+            "text": "Cancel run",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Automation engine · Static concept, 1440 × 900 target viewport",
+          "Run workflow",
+          "Cancel run",
+          "Workflows",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Triggers",
+          "Execution history",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0015",
+      "path": "design/original/personal-os/15.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "751681e531422cdca127fcd16ce410cf9893e8b1e4d9ad2c59aaa2a023ceaa7f",
+      "bytes": 1846,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Work Modes",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Work Modes"
+          },
+          {
+            "level": 2,
+            "text": "Work mode"
+          },
+          {
+            "level": 2,
+            "text": "Development mode"
+          },
+          {
+            "level": 2,
+            "text": "AI coding mode"
+          },
+          {
+            "level": 2,
+            "text": "End work"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Start mode",
+            "disabled": true
+          },
+          {
+            "text": "Stop mode",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Work modes · Static concept, 1440 × 900 target viewport",
+          "Start mode",
+          "Stop mode",
+          "Work mode",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Development mode",
+          "AI coding mode",
+          "End work",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0016",
+      "path": "design/original/personal-os/16.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "8db53268c09ecb80fcb90076fca3706a0aeac3e87893c16d2b5a6b8d7eb49681",
+      "bytes": 1834,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Knowledge",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Knowledge"
+          },
+          {
+            "level": 2,
+            "text": "Notes"
+          },
+          {
+            "level": 2,
+            "text": "Snippets"
+          },
+          {
+            "level": 2,
+            "text": "Decision records"
+          },
+          {
+            "level": 2,
+            "text": "Search"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "New note",
+            "disabled": true
+          },
+          {
+            "text": "Save note",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Knowledge base · Static concept, 1440 × 900 target viewport",
+          "New note",
+          "Save note",
+          "Notes",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Snippets",
+          "Decision records",
+          "Search",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0017",
+      "path": "design/original/personal-os/17.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "89e1ec1b0c77eac64f9bac42755b5248468a7aaf22de691c80cdd0891d527a98",
+      "bytes": 1747,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "API Requests",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "API Requests"
+          },
+          {
+            "level": 2,
+            "text": "Collections"
+          },
+          {
+            "level": 2,
+            "text": "Environment variables"
+          },
+          {
+            "level": 2,
+            "text": "Request and response"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Send request",
+            "disabled": true
+          },
+          {
+            "text": "Save request",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "API manager · Static concept, 1440 × 900 target viewport",
+          "Send request",
+          "Save request",
+          "Collections",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Environment variables",
+          "Request and response",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0018",
+      "path": "design/original/personal-os/18.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "9fdca1b14c30d13523dc380f16abdad4b08962790d1f4b78b4dac046ad4fc302",
+      "bytes": 1707,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Tasks",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Tasks"
+          },
+          {
+            "level": 2,
+            "text": "Today"
+          },
+          {
+            "level": 2,
+            "text": "Upcoming"
+          },
+          {
+            "level": 2,
+            "text": "Reminders"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Add task",
+            "disabled": true
+          },
+          {
+            "text": "Complete task",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Tasks and calendar · Static concept, 1440 × 900 target viewport",
+          "Add task",
+          "Complete task",
+          "Today",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Upcoming",
+          "Reminders",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0019",
+      "path": "design/original/personal-os/19.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "ef138595a0e27a449820c3ddcbba3ba9977003fb21356b95892eca0b2fcd3073",
+      "bytes": 1713,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Files",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Files"
+          },
+          {
+            "level": 2,
+            "text": "Pinned folders"
+          },
+          {
+            "level": 2,
+            "text": "Search"
+          },
+          {
+            "level": 2,
+            "text": "Backup jobs"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Find files",
+            "disabled": true
+          },
+          {
+            "text": "Preview backup",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "File manager · Static concept, 1440 × 900 target viewport",
+          "Find files",
+          "Preview backup",
+          "Pinned folders",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Search",
+          "Backup jobs",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0020",
+      "path": "design/original/personal-os/20.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "830f47253c1c69a1e46a1e610bc87c9ead071839b36bc6ecaf82b84f93029f80",
+      "bytes": 1730,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Finance",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Finance"
+          },
+          {
+            "level": 2,
+            "text": "Transactions"
+          },
+          {
+            "level": 2,
+            "text": "Subscriptions"
+          },
+          {
+            "level": 2,
+            "text": "Monthly totals"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Add transaction",
+            "disabled": true
+          },
+          {
+            "text": "Export CSV",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Personal finance · Static concept, 1440 × 900 target viewport",
+          "Add transaction",
+          "Export CSV",
+          "Transactions",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Subscriptions",
+          "Monthly totals",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0021",
+      "path": "design/original/personal-os/21.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "04df208664fa0feac48ccbfdbfb7ddacf343436cfb421485d1fdb3d5b21193eb",
+      "bytes": 1608,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Vault",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Vault"
+          },
+          {
+            "level": 2,
+            "text": "Credential references"
+          },
+          {
+            "level": 2,
+            "text": "Access history"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Add reference",
+            "disabled": true
+          },
+          {
+            "text": "Remove reference",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Secure vault · Static concept, 1440 × 900 target viewport",
+          "Add reference",
+          "Remove reference",
+          "Credential references",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Access history",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0022",
+      "path": "design/original/personal-os/22.html",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "d681da013c6b89ec12e033ee951720e8009ed4b8994f2e3170f201ac4b235045",
+      "bytes": 1754,
+      "role": "mockup",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [
+          "style.css"
+        ],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "html",
+        "title": "Release checks",
+        "lang": "en",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Release checks"
+          },
+          {
+            "level": 2,
+            "text": "Module health"
+          },
+          {
+            "level": 2,
+            "text": "Regression results"
+          },
+          {
+            "level": 2,
+            "text": "Backup status"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Run checks",
+            "disabled": true
+          },
+          {
+            "text": "Export report",
+            "disabled": true
+          }
+        ],
+        "links": [
+          {
+            "text": "Overview",
+            "href": "01.html"
+          },
+          {
+            "text": "Settings",
+            "href": "02.html"
+          },
+          {
+            "text": "Network",
+            "href": "03.html"
+          },
+          {
+            "text": "Proxy health",
+            "href": "04.html"
+          },
+          {
+            "text": "Browsers",
+            "href": "05.html"
+          },
+          {
+            "text": "Projects",
+            "href": "06.html"
+          },
+          {
+            "text": "Commands",
+            "href": "07.html"
+          },
+          {
+            "text": "Scripts",
+            "href": "08.html"
+          },
+          {
+            "text": "Git",
+            "href": "09.html"
+          },
+          {
+            "text": "System",
+            "href": "10.html"
+          },
+          {
+            "text": "Toolbox",
+            "href": "11.html"
+          },
+          {
+            "text": "AI Agents",
+            "href": "12.html"
+          },
+          {
+            "text": "Agent Context",
+            "href": "13.html"
+          },
+          {
+            "text": "Automation",
+            "href": "14.html"
+          },
+          {
+            "text": "Work Modes",
+            "href": "15.html"
+          },
+          {
+            "text": "Knowledge",
+            "href": "16.html"
+          },
+          {
+            "text": "API Requests",
+            "href": "17.html"
+          },
+          {
+            "text": "Tasks",
+            "href": "18.html"
+          },
+          {
+            "text": "Files",
+            "href": "19.html"
+          },
+          {
+            "text": "Finance",
+            "href": "20.html"
+          },
+          {
+            "text": "Vault",
+            "href": "21.html"
+          },
+          {
+            "text": "Release checks",
+            "href": "22.html"
+          }
+        ],
+        "inputs": [],
+        "labels": [],
+        "images": [],
+        "landmarks": [
+          "header",
+          "aside",
+          "main",
+          "footer"
+        ],
+        "forms": 0,
+        "scripts": {
+          "inline": 0,
+          "external": []
+        },
+        "visible_text": [
+          "Personal Manager / Proposed design",
+          "Overview",
+          "Settings",
+          "Network",
+          "Proxy health",
+          "Browsers",
+          "Projects",
+          "Commands",
+          "Scripts",
+          "Git",
+          "System",
+          "Toolbox",
+          "AI Agents",
+          "Agent Context",
+          "Automation",
+          "Work Modes",
+          "Knowledge",
+          "API Requests",
+          "Tasks",
+          "Files",
+          "Finance",
+          "Vault",
+          "Release checks",
+          "Release and integration · Static concept, 1440 × 900 target viewport",
+          "Run checks",
+          "Export report",
+          "Module health",
+          "Illustrative content · no live data",
+          "Not connected to application",
+          "Regression results",
+          "Backup status",
+          "State variants require approval · actions intentionally disabled"
+        ]
+      }
+    },
+    {
+      "id": "AS-PERSONAL-OS-0023",
+      "path": "design/original/personal-os/style.css",
+      "source_id": "SRC-DESIGN",
+      "version": "0.1",
+      "sha256": "d047738e1d40414058e8e4a16f8feda423ebfb11756a66d9fdbb08a782c3e8b3",
+      "bytes": 868,
+      "role": "shared",
+      "phase": "target",
+      "notes": "Proposed static design asset; no runtime evidence.",
+      "static_dependencies": {
+        "local": [],
+        "missing": [],
+        "external": [],
+        "review": "Static src/link/CSS url only; not a complete runtime dependency graph. Never executed."
+      },
+      "observed": {
+        "kind": "css",
+        "colors": [
+          "#101319",
+          "#10231e",
+          "#171b23",
+          "#1b2029",
+          "#214239",
+          "#303640",
+          "#70d5b6",
+          "#a4adba",
+          "#e6eaf0"
+        ],
+        "font_families": [],
+        "font_sizes": [
+          "28px"
+        ],
+        "custom_properties": []
+      }
+    }
+  ],
+  "screens": [
+    {
+      "screen_id": "SCR-01",
+      "status": "approved_scoped",
+      "asset_ids": [],
+      "specification": "User-supplied dashboard screenshot in conversation on 2026-12-18. Bind only current VPN state, local checks, Chrome Dev launcher and Settings; mark all other modules Planned and inert.",
+      "ui_delta": "Dark workspace shell, grouped sidebar, status cards and responsive module grid using current Rust/eframe shell.",
+      "interactions": "Use existing VPN, local probe, Chrome Dev and Settings behavior; command search is visibly disabled and Planned.",
+      "component_mapping": "See design/CURRENT_CODE_MAPPING.md; reuse current state and pages, add only Overview shell/cards.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "PM-01 screenshot integration approved; runtime visual and degraded-state acceptance pending. Other screens remain gated.",
+      "states": [
+        {
+          "name": "Default dashboard",
+          "status": "approved_scoped",
+          "asset_ids": [],
+          "notes": "User screenshot is a conversation asset, not stored in this repository; runtime visual capture is pending.",
+          "covers": [
+            "Overview: current VPN, local proxy checks, Chrome Dev, Settings and Planned module cards."
+          ]
+        },
+        {
+          "name": "Disconnected / unavailable local checks",
+          "status": "behavior_scoped",
+          "asset_ids": [],
+          "notes": "Use existing Not checked/degraded state copy; runtime acceptance is pending.",
+          "covers": [
+            "Overview: unavailable local probes are shown as degraded; internal network access remains untested."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-01-V"
+      ],
+      "visual_acceptance": [
+          "Match supplied screenshot layout, verify current navigation and degraded local-check copy at supported viewports. Runtime screenshot pending."
+      ],
+      "requirement_ids": [
+        "REQ-01"
+      ],
+      "task_ids": [
+        "PM-01"
+      ]
+    },
+    {
+      "screen_id": "SCR-02",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0002"
+      ],
+      "specification": "Settings panels: WSL profile;Credential reference;Theme;Auto connect; actions: Save settings;Delete saved password; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for settings and credential adapter",
+      "interactions": "validate configuration and use OS credential storage, never plaintext",
+      "component_mapping": "Audit actual settings and credential adapter components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Settings and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0002"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Settings: default concept with WSL profile, Credential reference, Theme, Auto connect."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Settings: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-02-V"
+      ],
+      "visual_acceptance": [
+        "Settings matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-02"
+      ],
+      "task_ids": [
+        "PM-02"
+      ]
+    },
+    {
+      "screen_id": "SCR-03",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0003"
+      ],
+      "specification": "Network panels: VPN profiles;Tunnel status;Connection log; actions: Connect;Disconnect;Reconnect; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for VPN process adapter",
+      "interactions": "own only spawned OpenVPN process, reconcile tunnel and process state",
+      "component_mapping": "Audit actual VPN process adapter components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Network and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0003"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Network: default concept with VPN profiles, Tunnel status, Connection log."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Network: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-03-V"
+      ],
+      "visual_acceptance": [
+        "Network matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-03"
+      ],
+      "task_ids": [
+        "PM-03"
+      ]
+    },
+    {
+      "screen_id": "SCR-04",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0004"
+      ],
+      "specification": "Proxy health panels: Local port;DNS;Tunnel route;Health history; actions: Run diagnostics;Restart proxy; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for proxy adapter and health checks",
+      "interactions": "verify loopback listener, proxy request and approved internal route; fail closed on tunnel loss",
+      "component_mapping": "Audit actual proxy adapter and health checks components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Proxy health and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0004"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Proxy health: default concept with Local port, DNS, Tunnel route, Health history."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Proxy health: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-04-V"
+      ],
+      "visual_acceptance": [
+        "Proxy health matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-04"
+      ],
+      "task_ids": [
+        "PM-04"
+      ]
+    },
+    {
+      "screen_id": "SCR-05",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0005"
+      ],
+      "specification": "Browsers panels: Normal profile;Dev profile;VPN profile; actions: Launch;Edit profile; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for browser launcher",
+      "interactions": "isolate user data directories and proxy flags; restrict debug endpoint to loopback",
+      "component_mapping": "Audit actual browser launcher components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Browsers and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0005"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Browsers: default concept with Normal profile, Dev profile, VPN profile."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Browsers: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-05-V"
+      ],
+      "visual_acceptance": [
+        "Browsers matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-05"
+      ],
+      "task_ids": [
+        "PM-05"
+      ]
+    },
+    {
+      "screen_id": "SCR-06",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0006"
+      ],
+      "specification": "Projects panels: Project folders;Repository links;Environment links; actions: Add project;Open workspace; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for project registry",
+      "interactions": "validate local paths and launch approved tools without shell interpolation",
+      "component_mapping": "Audit actual project registry components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Projects and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0006"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Projects: default concept with Project folders, Repository links, Environment links."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Projects: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-06-V"
+      ],
+      "visual_acceptance": [
+        "Projects matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-06"
+      ],
+      "task_ids": [
+        "PM-06"
+      ]
+    },
+    {
+      "screen_id": "SCR-07",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0007"
+      ],
+      "specification": "Commands panels: Search commands;Recent commands;Keyboard shortcuts; actions: Search;Run command; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for command registry and palette",
+      "interactions": "register typed commands with permission checks and keyboard navigation",
+      "component_mapping": "Audit actual command registry and palette components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Commands and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0007"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Commands: default concept with Search commands, Recent commands, Keyboard shortcuts."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Commands: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-07-V"
+      ],
+      "visual_acceptance": [
+        "Commands matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-07"
+      ],
+      "task_ids": [
+        "PM-07"
+      ]
+    },
+    {
+      "screen_id": "SCR-08",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0008"
+      ],
+      "specification": "Scripts panels: Script catalog;Arguments;Execution output; actions: Run script;Cancel; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for process runner",
+      "interactions": "execute approved scripts with argument arrays, timeout and redacted output",
+      "component_mapping": "Audit actual process runner components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Scripts and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0008"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Scripts: default concept with Script catalog, Arguments, Execution output."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Scripts: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-08-V"
+      ],
+      "visual_acceptance": [
+        "Scripts matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-08"
+      ],
+      "task_ids": [
+        "PM-08"
+      ]
+    },
+    {
+      "screen_id": "SCR-09",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0009"
+      ],
+      "specification": "Git panels: Repositories;Branch status;Working tree; actions: Fetch;View diff;Pull; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for git adapter",
+      "interactions": "read status without modifying files; gate pull on dirty tree and explicit confirmation",
+      "component_mapping": "Audit actual git adapter components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Git and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0009"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Git: default concept with Repositories, Branch status, Working tree."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Git: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-09-V"
+      ],
+      "visual_acceptance": [
+        "Git matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-09"
+      ],
+      "task_ids": [
+        "PM-09"
+      ]
+    },
+    {
+      "screen_id": "SCR-10",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0010"
+      ],
+      "specification": "System panels: CPU and RAM;Disk;Ports;WSL services; actions: Refresh;Inspect port; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for system metrics adapter",
+      "interactions": "sample bounded resource metrics and map listeners to process identity",
+      "component_mapping": "Audit actual system metrics adapter components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve System and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0010"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "System: default concept with CPU and RAM, Disk, Ports, WSL services."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "System: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-10-V"
+      ],
+      "visual_acceptance": [
+        "System matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-10"
+      ],
+      "task_ids": [
+        "PM-10"
+      ]
+    },
+    {
+      "screen_id": "SCR-11",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0011"
+      ],
+      "specification": "Toolbox panels: JSON formatter;Base64;JWT decoder;UUID;Regex;Hash;Diff; actions: Transform;Copy result; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for local transformation utilities",
+      "interactions": "perform transformations locally with size limits; JWT decoding is not verification",
+      "component_mapping": "Audit actual local transformation utilities components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Toolbox and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0011"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Toolbox: default concept with JSON formatter, Base64, JWT decoder, UUID, Regex, Hash, Diff."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Toolbox: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-11-V"
+      ],
+      "visual_acceptance": [
+        "Toolbox matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-11"
+      ],
+      "task_ids": [
+        "PM-11"
+      ]
+    },
+    {
+      "screen_id": "SCR-12",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0012"
+      ],
+      "specification": "AI Agents panels: Agent profiles;CLI availability;Active sessions; actions: Launch agent;Stop session; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for agent process adapters",
+      "interactions": "discover installed CLI and launch in approved project directory with explicit permissions",
+      "component_mapping": "Audit actual agent process adapters components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve AI Agents and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0012"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "AI Agents: default concept with Agent profiles, CLI availability, Active sessions."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "AI Agents: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-12-V"
+      ],
+      "visual_acceptance": [
+        "AI Agents matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-12"
+      ],
+      "task_ids": [
+        "PM-12"
+      ]
+    },
+    {
+      "screen_id": "SCR-13",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0013"
+      ],
+      "specification": "Agent Context panels: Session metadata;Handoffs;Prompt library;Skills and MCP; actions: Create handoff;Export context; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for session metadata store",
+      "interactions": "store durable summaries locally, exclude secrets and require approval for external transfer",
+      "component_mapping": "Audit actual session metadata store components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Agent Context and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0013"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Agent Context: default concept with Session metadata, Handoffs, Prompt library, Skills and MCP."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Agent Context: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-13-V"
+      ],
+      "visual_acceptance": [
+        "Agent Context matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-13"
+      ],
+      "task_ids": [
+        "PM-13"
+      ]
+    },
+    {
+      "screen_id": "SCR-14",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0014"
+      ],
+      "specification": "Automation panels: Workflows;Triggers;Execution history; actions: Run workflow;Cancel run; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for workflow scheduler",
+      "interactions": "execute typed command DAG with timeouts, dependency failures and cancellation",
+      "component_mapping": "Audit actual workflow scheduler components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Automation and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0014"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Automation: default concept with Workflows, Triggers, Execution history."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Automation: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-14-V"
+      ],
+      "visual_acceptance": [
+        "Automation matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-14"
+      ],
+      "task_ids": [
+        "PM-14"
+      ]
+    },
+    {
+      "screen_id": "SCR-15",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0015"
+      ],
+      "specification": "Work Modes panels: Work mode;Development mode;AI coding mode;End work; actions: Start mode;Stop mode; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for workflow presets",
+      "interactions": "compose approved commands and compensate only resources created by the run",
+      "component_mapping": "Audit actual workflow presets components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Work Modes and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0015"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Work Modes: default concept with Work mode, Development mode, AI coding mode, End work."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Work Modes: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-15-V"
+      ],
+      "visual_acceptance": [
+        "Work Modes matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-15"
+      ],
+      "task_ids": [
+        "PM-15"
+      ]
+    },
+    {
+      "screen_id": "SCR-16",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0016"
+      ],
+      "specification": "Knowledge panels: Notes;Snippets;Decision records;Search; actions: New note;Save note; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for knowledge storage",
+      "interactions": "store local Markdown with safe preview and indexed search",
+      "component_mapping": "Audit actual knowledge storage components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Knowledge and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0016"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Knowledge: default concept with Notes, Snippets, Decision records, Search."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Knowledge: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-16-V"
+      ],
+      "visual_acceptance": [
+        "Knowledge matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-16"
+      ],
+      "task_ids": [
+        "PM-16"
+      ]
+    },
+    {
+      "screen_id": "SCR-17",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0017"
+      ],
+      "specification": "API Requests panels: Collections;Environment variables;Request and response; actions: Send request;Save request; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for HTTP request adapter",
+      "interactions": "validate destination and method, mask auth headers and separate environments",
+      "component_mapping": "Audit actual HTTP request adapter components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve API Requests and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0017"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "API Requests: default concept with Collections, Environment variables, Request and response."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "API Requests: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-17-V"
+      ],
+      "visual_acceptance": [
+        "API Requests matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-17"
+      ],
+      "task_ids": [
+        "PM-17"
+      ]
+    },
+    {
+      "screen_id": "SCR-18",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0018"
+      ],
+      "specification": "Tasks panels: Today;Upcoming;Reminders; actions: Add task;Complete task; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for task store and reminder scheduler",
+      "interactions": "persist local tasks and reminders with timezone-aware scheduling",
+      "component_mapping": "Audit actual task store and reminder scheduler components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Tasks and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0018"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Tasks: default concept with Today, Upcoming, Reminders."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Tasks: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-18-V"
+      ],
+      "visual_acceptance": [
+        "Tasks matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-18"
+      ],
+      "task_ids": [
+        "PM-18"
+      ]
+    },
+    {
+      "screen_id": "SCR-19",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0019"
+      ],
+      "specification": "Files panels: Pinned folders;Search;Backup jobs; actions: Find files;Preview backup; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for file index and backup adapter",
+      "interactions": "scope search to approved roots and preview writes before backup",
+      "component_mapping": "Audit actual file index and backup adapter components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Files and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0019"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Files: default concept with Pinned folders, Search, Backup jobs."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Files: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-19-V"
+      ],
+      "visual_acceptance": [
+        "Files matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-19"
+      ],
+      "task_ids": [
+        "PM-19"
+      ]
+    },
+    {
+      "screen_id": "SCR-20",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0020"
+      ],
+      "specification": "Finance panels: Transactions;Subscriptions;Monthly totals; actions: Add transaction;Export CSV; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for finance ledger",
+      "interactions": "store manual entries in integer minor units with currency and local-only export",
+      "component_mapping": "Audit actual finance ledger components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Finance and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0020"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Finance: default concept with Transactions, Subscriptions, Monthly totals."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Finance: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-20-V"
+      ],
+      "visual_acceptance": [
+        "Finance matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-20"
+      ],
+      "task_ids": [
+        "PM-20"
+      ]
+    },
+    {
+      "screen_id": "SCR-21",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0021"
+      ],
+      "specification": "Vault panels: Credential references;Access history; actions: Add reference;Remove reference; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for vault reference UI",
+      "interactions": "use OS-backed secret storage and restrict access to authorized commands",
+      "component_mapping": "Audit actual vault reference UI components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Vault and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0021"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Vault: default concept with Credential references, Access history."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Vault: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-21-V"
+      ],
+      "visual_acceptance": [
+        "Vault matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-21"
+      ],
+      "task_ids": [
+        "PM-21"
+      ]
+    },
+    {
+      "screen_id": "SCR-22",
+      "status": "available",
+      "asset_ids": [
+        "AS-PERSONAL-OS-0022"
+      ],
+      "specification": "Release checks panels: Module health;Regression results;Backup status; actions: Run checks;Export report; sidebar: Overview, Settings, Network, Proxy health, Browsers, Projects, Commands, Scripts, Git, System, Toolbox, AI Agents, Agent Context, Automation, Work Modes, Knowledge, API Requests, Tasks, Files, Finance, Vault, Release checks",
+      "ui_delta": "Proposed layout for release pipeline and integration tests",
+      "interactions": "verify packaging, migration, recovery and cross-module permission boundaries",
+      "component_mapping": "Audit actual release pipeline and integration tests components before reuse.",
+      "dependency_review": "Local shared CSS; static navigation links; no external scripts.",
+      "gate": "Approve Release checks and missing failure variant.",
+      "states": [
+        {
+          "name": "Default concept",
+          "status": "available",
+          "asset_ids": [
+            "AS-PERSONAL-OS-0022"
+          ],
+          "notes": "Static proposed HTML only.",
+          "covers": [
+            "Release checks: default concept with Module health, Regression results, Backup status."
+          ]
+        },
+        {
+          "name": "Failure variant",
+          "status": "missing",
+          "asset_ids": [],
+          "notes": "Approve recovery copy and behavior before implementation.",
+          "covers": [
+            "Release checks: failure or unavailable state with actionable recovery."
+          ]
+        }
+      ],
+      "decision_ids": [
+        "DEC-DESIGN"
+      ],
+      "visual_test_ids": [
+        "TEST-22-V"
+      ],
+      "visual_acceptance": [
+        "Release checks matches approved concept at target viewport; verify keyboard focus and error recovery."
+      ],
+      "requirement_ids": [
+        "REQ-22"
+      ],
+      "task_ids": [
+        "PM-22"
+      ]
+    }
+  ],
+  "unmapped_asset_ids": [
+    "AS-PERSONAL-OS-0023"
+  ]
+}
