@@ -2,7 +2,7 @@
 
 ## Purpose and ownership
 
-Own WSL command construction and reusable process spawn/output primitives for the Windows application. Keep OS-specific details out of feature domain code and eframe UI.
+Own WSL command construction and reusable process spawn/output primitives for the Windows application. Keep OS-specific details out of feature domain code and Slint UI.
 
 ## Interfaces and dependencies
 

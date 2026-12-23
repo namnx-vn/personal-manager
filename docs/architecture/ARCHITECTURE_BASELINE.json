@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "baseline_version": "1.0",
+  "baseline_version": "1.1",
   "approval_status": "approved_by_user",
-  "approval_evidence": "User instruction on 2026-12-18: implement the full architecture prompt after discovery and architecture approval gate.",
+  "approval_evidence": "ADR-0001 approved by user instruction on 2026-12-18; ADR-0002 approved by user on 2026-12-22 to replace eframe with Slint.",
   "architecture_style": "modular_monolith",
   "workspace": {
     "root_manifest": "Cargo.toml",
     "package_names": ["personal-manager"],
     "allow_unlisted_packages": false,
-    "allowed_direct_dependencies": ["eframe", "keyring", "serde", "serde_json", "zeroize"]
+    "allowed_direct_dependencies": ["slint", "slint-build", "keyring", "serde", "serde_json", "zeroize"]
   },
   "required_documentation": [
     "AGENTS.md",
@@ -37,13 +37,14 @@
     {"name": "core", "path": "src/core", "layer": "shared-primitive"},
     {"name": "network", "path": "src/features/network", "layer": "feature"},
     {"name": "browser", "path": "src/features/browser.rs", "layer": "feature"},
+    {"name": "projects", "path": "src/features/projects.rs", "layer": "feature"},
     {"name": "platform", "path": "src/platform", "layer": "infrastructure"},
     {"name": "settings", "path": "src/settings", "layer": "infrastructure"},
     {"name": "security", "path": "src/security", "layer": "infrastructure"}
   ],
   "dependency_policy": {
     "source_boundary_checks": [
-      {"path": "src/features/network/domain.rs", "forbidden_import_prefixes": ["crate::", "eframe::", "keyring::", "serde::", "std::process"]},
+      {"path": "src/features/network/domain.rs", "forbidden_import_prefixes": ["crate::", "slint::", "keyring::", "serde::", "std::process"]},
       {"path": "src/platform", "forbidden_import_prefixes": ["crate::app", "crate::features"]}
     ]
   },

@@ -13,15 +13,16 @@ Windows PowerShell, VS Code/Codex, Ubuntu-24.04 WSL2 (verify installed). Install
 - start.sh: umask 077, /run/personal-manager, flock, temporary auth file, trap cleanup, starts tinyproxy BEFORE openvpn, stores PID, waits for child. Uses --auth-nocache --auth-retry none. Temporary credential remains until cleanup. stop.sh checks PID and /proc/PID/comm then sends TERM. No kill switch.
 - README.md: setup and build instructions. No Cargo.lock or tests in archive.
 
-## Current blocker
-Observed user cargo build --release failed fetching https://index.crates.io/config.json: curl error 60, Schannel SEC_E_UNTRUSTED_ROOT (0x80090325). Not evidence of Rust compilation error. Cause not confirmed. Diagnose with curl.exe -v https://index.crates.io/config.json, proxy environment and Cargo config. Use verified IT CA or approved network; never disable certificate verification. Build and runtime remain NOT_RUN/NOT_VERIFIED. No EXE delivered.
+## Initial source archive blocker (historical)
+- On 2026-12-18, `cargo build --release` could not fetch crates.io through the configured TLS proxy. That blocked the initial eframe source archive build at the time.
+- This was superseded during the Slint migration on 2026-12-22: locked offline resolution, debug checks/tests, and an optimized release build all passed. Interactive GUI/runtime acceptance remains separate and NOT_VERIFIED.
 
-## Known gaps / audit targets
+## Known gaps / audit targets (initial source archive)
 - Proxy starts before tunnel readiness and may route directly when VPN fails; highest security gap. Stop cleanup also stops shared tinyproxy service; assess ownership and preserve unrelated services.
 - Root WSL invocation and arbitrary profile directives are trust boundaries. Review privileged hooks, file ownership, auth temp file lifetime, stale files and PID reuse. Existing PID check only checks process name.
 - Status is string-based; health probes can be stale or reflect unrelated tunnel/proxy. No session generation ID, probe timeout for WSL command, robust lifecycle/exit handling or end-to-end verification. App close behavior not verified. UI can report OpenVPN connected while proxy health fails.
 - Password keyring is single account; multi-profile credential isolation not implemented. Config save atomicity and error handling need review.
-- No file picker, tray, toast, reconnect policy, firewall UI, automated startup registration, installer, tests or Windows runtime evidence. Startup shortcut is manual. No proof of DNS leak prevention or browser bypass protection.
+- No file picker, tray, toast, reconnect policy, firewall UI, automated startup registration, or installer. Startup shortcut is manual. No proof of DNS leak prevention or browser bypass protection. Interactive Windows GUI/runtime acceptance remains unverified.
 
 ## Proposed roadmap (not an approved detailed implementation plan)
 P0: inspect actual workspace/diff, diagnose Cargo TLS, compile baseline, record environment and real service state. Add safe test fixtures and gitignore.
@@ -71,7 +72,7 @@ P5: packaging, release build, Windows manual acceptance, optional installer. No 
 
 ## Update — 2026-12-18 PM-00 repository discovery
 - Audited current checkout at HEAD `342e532f2e9242a9336e7deed623cbfa08796349c576be946fe73eec556b4fea` on `master`; local `origin/master` points to the same revision. Pre-existing edits remain in `AGENTS.md`, `CONTEXT.md`, `README.md`, `src/main.rs`, and untracked `docs/`.
-- Confirmed current stack is Rust 2021/eframe 0.31 with keyring, serde/serde_json and zeroize; the app is a single `src/main.rs` binary with VPN, Chrome Dev and Settings pages. It uses WSL child-process stdio, in-process mpsc events, JSON settings, Windows Credential Manager and one Chrome Dev launcher. There is no separate IPC/HTTP API, database schema, message catalog or Rust test suite.
+- At this stage the stack was Rust 2021/eframe 0.31 with keyring, serde/serde_json and zeroize; the app was a single `src/main.rs` binary with VPN, Chrome Dev and Settings pages. It used WSL child-process stdio, in-process mpsc events, JSON settings, Windows Credential Manager and one Chrome Dev launcher. There was no separate IPC/HTTP API, database schema, message catalog or Rust test suite.
 - Reconciled plan evidence under `docs/Personal_Manager_Plan/`: added source anchors and current REQ-01–REQ-05 findings; documented REUSE/EXTEND/REFACTOR_MINIMAL/NEW/BLOCKED; clarified process boundary and test limitations. This folder differs from the requested `docs/plans/personal-manager/`; `docs/personal-workbench-plan.md` remains separate.
 - No application code, dependency, VPN/network setting or build configuration changed. No cargo tests/build, app launch, Chrome launch, WSL command or VPN operation was run. Windows build/runtime and end-to-end proxy behavior remain NOT_VERIFIED.
 - PM-00 discovery checkpoints are recorded in the plan progress log. PM-01 and later work remains blocked pending design/scope approval. Next: review the reconciled plan and resolve its canonical path/scope; before application edits, reconcile the dirty working tree and run the required `git pull --ff-only` check.
@@ -97,3 +98,48 @@ P5: packaging, release build, Windows manual acceptance, optional installer. No 
 - `cargo audit --version` is blocked locally because cargo-audit is not installed. The workflow installs/runs it on CI, but hosted CI has not run. No dependency/tool was installed in this workspace.
 - Windows release compilation is verified in this environment. GUI visual acceptance, Chrome launch, WSL/VPN/Tinyproxy runtime, credential-manager runtime, and end-to-end proxy behavior were not run. No company profile/credential, live network, firewall, route, certificate, or global proxy action was used. Do not claim VPN protection, fail-closed behavior, kill switch, or complete Chrome traffic capture.
 - Next action: run manual UI/Chrome and WSL/VPN acceptance only in a controlled environment with auto-connect and Tinyproxy ownership confirmed; then record that evidence separately from CI checks. Branch protection remains unchanged; if available, require `Quality gates / windows`.
+
+## Update - 2026-12-21 Projects folder shortcut
+- User requested that the app's Projects item open the existing `F:\Projects` folder in File Explorer.
+- Added a narrow Projects feature port and fixed Windows Explorer launcher using the existing structured process boundary. Wired it through app bootstrap and replaced the disabled Projects sidebar item with a click action. Launch errors are shown through the existing app notice.
+- Updated README interface notes. No settings, folder contents, network state, dependencies, or credentials were changed.
+- User explicitly directed to skip `git pull --ff-only` after the initial attempt was blocked by denied access to `.git/FETCH_HEAD`; implementation proceeded from the previously observed clean `master` branch aligned with `origin/master`.
+- No tests or runtime checks were run. Windows Explorer launch and GUI behavior remain unverified in this session.
+- Next: build and manually click Projects on Windows when verification is requested.
+
+## Update - 2026-12-21 Projects folder listing
+- User asked for the Projects tab to display folders from `F:\Projects` and clarified that each project should link to both File Explorer and VS Code.
+- Projects now loads immediate child directories on tab entry, sorts them by name, and provides per-folder Explorer and VS Code launch buttons plus a refresh action. Folder paths are passed as separate process arguments; VS Code launch uses the `code` command available on PATH.
+- Updated README and architecture ownership/structure docs. The displayed names are derived from local directory entries; project contents are not read.
+- No tests, formatting, lint, build, or runtime checks were run. GUI listing and Windows launch behavior remain unverified. VS Code launch requires the `code` command to be available.
+- Next: run Rust/architecture checks and manually verify the Projects tab on Windows when requested.
+
+## Update - 2026-12-22 Dashboard visual density
+- User compared the current Overview screen with a denser dashboard design. The module cards were stretching because their bottom action used a right-aligned layout in the remaining vertical space. Moved each action beside its card content and tightened local spacing; status cards now place their action beside the status and no longer impose the oversized minimum height.
+- Made dashboard and app brand titles use the explicit light text color. Kept the existing set of real status cards; System and Work Mode data are not implemented, so no placeholder status was added.
+- Changed files for this update: `src/app/ui/components.rs`, `src/app/ui/pages.rs`, and this context entry. Existing Projects changes in `src/app/ui/pages.rs` were preserved.
+- `git pull --ff-only` completed and reported `Already up to date.` Architecture validation, `cargo check --locked --offline`, `cargo clippy --all-targets --locked --offline -- -D warnings`, and `cargo test --locked --offline` passed (15 tests). `cargo fmt --check` still reports formatting in pre-existing local Projects code in `src/app/ui/pages.rs` and `src/features/projects.rs`; those unrelated lines were left untouched.
+- GUI visual acceptance was not run. No VPN, WSL, Chrome, or network action was started.
+- Next: inspect the revised Overview in the Windows app and tune card spacing only if the rendered result still differs from the target.
+
+## Update - 2026-12-22 Slint UI integration
+- User approved ADR-0002. It replaces eframe/egui with Slint 1.19.1 and architecture baseline 1.1 records the approved dependency boundary.
+- Added Slint build integration (`build.rs`, `ui/app-window.slint`) and replaced the egui lifecycle with `src/app/ui/controller.rs`. Existing Network, Browser, Projects, settings, and credential implementations remain behind their app-facing ports. Network connection setup now runs on a worker thread; the Slint UI timer applies channel events on the UI thread.
+- Overview now uses a resizable dark slate/teal layout with a custom frameless title bar, four real status cards, a compact grid linking to implemented VPN, proxy, browser, Projects, and Settings actions, and a recent activity panel backed by the existing VPN log. Unimplemented modules remain absent. Projects folder listing/Explorer/VS Code actions are connected.
+- Updated Cargo dependencies and lockfile, architecture policy and fixtures, ADR index, module guidance, README, and root instructions. Removed the eframe UI components/pages/theme after porting their existing workflows.
+- Verification passed: `cargo fmt --all -- --check`; `cargo check --locked --offline`; `cargo clippy --all-targets --locked --offline`; `cargo test --locked --offline` (15 passed); `cargo build --release --locked --offline`; `scripts/architecture/check_architecture.ps1`; `tests/architecture/test_architecture.ps1`; `cargo metadata --no-deps --format-version 1`; `git diff --check`.
+- No interactive GUI, VPN, WSL, Chrome, or proxy action was started. Windows interactive sizing/rendering and window shutdown remain NOT_VERIFIED. Existing app behavior still requires using Disconnect before closing to guarantee the managed VPN is stopped.
+- Next: manually launch with auto-connect disabled and inspect the Overview against the supplied design; then verify navigation, Projects launches, Settings, window resizing, and custom window controls.
+
+## Update - 2026-12-22 App icon integration
+- Added the generated shield/network image as `ui/app-icon.png`. Slint now uses it for the window icon and displays it in the custom title bar in place of the text badge.
+- Updated the README interface description. No dependencies, VPN behavior, network settings, or app state changed.
+- Verification passed: `cargo fmt --all -- --check`, `cargo check --locked --offline`, `cargo clippy --all-targets --locked --offline -- -D warnings`, `scripts/architecture/check_architecture.ps1`, and `git diff --check`.
+- `cargo test` and interactive Windows GUI acceptance were not run. The build validates the Slint markup and embedded asset; taskbar rendering remains to be visually checked.
+- Next: launch with auto-connect disabled and inspect the custom title bar and Windows taskbar icon.
+
+## Update - 2026-12-22 Icon vertical alignment
+- Centered the icon on the cross axis of the custom title-bar `HorizontalLayout` so it sits midway between the bar's top and bottom edges.
+- Verification passed: `cargo fmt --all -- --check`, `cargo check --locked --offline`, `cargo clippy --all-targets --locked --offline -- -D warnings`, and `scripts/architecture/check_architecture.ps1`. `git diff --check` passed before this context entry.
+- Slint compile emits an existing warning that `padding-top` at `ui/app-window.slint:640` only applies to layout elements. It is unrelated to the icon alignment and was left untouched. Interactive Windows rendering and `cargo test` were not run.
+- Next: visually confirm the icon position in the Windows app.

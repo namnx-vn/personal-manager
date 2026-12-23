@@ -4,7 +4,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the layer direction and [ARCHITECTURE
 
 ## Current Cargo boundary
 
-`personal-manager` is the only package. Its direct dependencies are `eframe`, `keyring`, `serde`, `serde_json`, and `zeroize`. The architecture validator reads `cargo metadata --no-deps` and fails on unlisted packages or direct dependencies. Do not add a dependency without the authorization required by root `AGENTS.md`.
+`personal-manager` is the only package. Its direct dependencies are `slint`, `slint-build`, `keyring`, `serde`, `serde_json`, and `zeroize`. `slint-build` is used only by the build script. The architecture validator reads `cargo metadata --no-deps` and fails on unlisted packages or direct dependencies. Do not add a dependency without the authorization required by root `AGENTS.md`.
 
 ## Internal Rust modules
 

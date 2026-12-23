@@ -68,7 +68,7 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 Personal Windows desktop app in Rust to manage company OpenVPN inside WSL2, with Chrome opt-in HTTP proxy via Tinyproxy/FoxyProxy. Preserve Windows host routing; no Docker, Electron or cloud dependency. Do not claim all Chrome traffic is captured.
 
 ## Baseline
-v0.1.1, source archive inspected. Rust edition 2021; eframe 0.31, keyring 3 windows-native, serde/serde_json 1, zeroize 1. Windows build/runtime NOT_VERIFIED. Read README.md, Cargo.toml, src/main.rs, start.sh, stop.sh before edits. See CONTEXT.md for evidence and roadmap.
+v0.1.1, source archive inspected. Rust edition 2021; Slint 1.19.1, keyring 3 windows-native, serde/serde_json 1, zeroize 1. Windows debug check/tests passed; interactive GUI/runtime NOT_VERIFIED. Read README.md, Cargo.toml, src/main.rs, start.sh, stop.sh before edits. See CONTEXT.md for evidence and roadmap.
 
 ## Rules
 - Preserve existing user changes; audit before implementation. Use small changes and tests. Do not invent successful build or VPN evidence.

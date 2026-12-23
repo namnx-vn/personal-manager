@@ -5,7 +5,8 @@
       "id": "personal-manager-id",
       "name": "personal-manager",
       "dependencies": [
-        {"name": "eframe"},
+        {"name": "slint"},
+        {"name": "slint-build"},
         {"name": "keyring"},
         {"name": "serde"},
         {"name": "serde_json"},

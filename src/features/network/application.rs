@@ -2,7 +2,7 @@ use super::{NetworkError, NetworkEvent};
 use crate::core::cancellation::CancellationToken;
 use std::sync::mpsc;
 
-pub(crate) trait NetworkPort {
+pub(crate) trait NetworkPort: Send + Sync {
     fn connect(
         &self,
         distro: &str,

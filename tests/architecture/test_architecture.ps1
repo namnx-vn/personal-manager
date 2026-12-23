@@ -18,13 +18,13 @@ if ($invalidErrors.Count -eq 0) {
 }
 
 $validSource = Get-Content (Join-Path $fixtures 'valid-domain-imports.rs') -Raw
-$validSourceErrors = Test-ImportBoundary -SourceText $validSource -ForbiddenPrefixes @('crate::', 'eframe::')
+$validSourceErrors = Test-ImportBoundary -SourceText $validSource -ForbiddenPrefixes @('crate::', 'slint::')
 if ($validSourceErrors.Count -ne 0) {
     throw "Valid source fixture was rejected: $($validSourceErrors -join '; ')"
 }
 
 $invalidSource = Get-Content (Join-Path $fixtures 'invalid-domain-imports.rs') -Raw
-$invalidSourceErrors = Test-ImportBoundary -SourceText $invalidSource -ForbiddenPrefixes @('crate::', 'eframe::')
+$invalidSourceErrors = Test-ImportBoundary -SourceText $invalidSource -ForbiddenPrefixes @('crate::', 'slint::')
 if ($invalidSourceErrors.Count -eq 0) {
     throw 'Invalid source fixture was accepted.'
 }

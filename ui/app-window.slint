@@ -1,0 +1,1271 @@
+import { CheckBox, LineEdit, ListView, ScrollView } from "std-widgets.slint";
+
+export struct ProjectEntry {
+    index: int,
+    name: string,
+    path: string,
+}
+
+component ActionButton inherits Rectangle {
+    in property <string> label;
+    in property <bool> primary: false;
+    in property <bool> enabled: true;
+    callback clicked;
+
+    height: 34px;
+    min-width: 76px;
+    background: !root.enabled ? #192229 : (root.primary ? #38d8b4 : #202a31);
+    border-color: !root.enabled ? #35464f : (root.primary ? #38d8b4 : #35464f);
+    border-width: 1px;
+    border-radius: 8px;
+
+    Text {
+        text: root.label;
+        color: !root.enabled ? #82939a : (root.primary ? #102d2e : #e3ecef);
+        font-size: 13px;
+        horizontal-alignment: center;
+        vertical-alignment: center;
+    }
+
+    TouchArea {
+        enabled: root.enabled;
+        clicked => { root.clicked(); }
+    }
+}
+
+component NavItem inherits Rectangle {
+    in property <string> badge;
+    in property <string> label;
+    in property <bool> selected: false;
+    callback clicked;
+
+    height: 40px;
+    background: root.selected ? #17413e : transparent;
+    border-radius: 8px;
+
+    HorizontalLayout {
+        padding-left: 12px;
+        padding-right: 10px;
+        spacing: 12px;
+
+        Text {
+            text: root.badge;
+            width: 28px;
+            color: root.selected ? #4adbbf : #9aabb1;
+            font-size: 12px;
+            font-weight: 700;
+            horizontal-alignment: center;
+            vertical-alignment: center;
+        }
+
+        Text {
+            text: root.label;
+            color: root.selected ? #4adbbf : #d7e1e4;
+            font-size: 14px;
+            vertical-alignment: center;
+            horizontal-stretch: 1;
+        }
+    }
+
+    TouchArea {
+        clicked => { root.clicked(); }
+    }
+}
+
+component WindowControl inherits Rectangle {
+    in property <string> glyph;
+    in property <bool> danger: false;
+    callback clicked;
+
+    width: 36px;
+    height: 34px;
+    background: root.danger ? #7d343b : #202a31;
+    border-radius: 6px;
+
+    Text {
+        text: root.glyph;
+        color: #d7e1e4;
+        font-size: 15px;
+        horizontal-alignment: center;
+        vertical-alignment: center;
+    }
+
+    TouchArea {
+        clicked => { root.clicked(); }
+    }
+}
+
+component StatusCard inherits Rectangle {
+    in property <string> badge;
+    in property <string> title;
+    in property <string> state;
+    in property <string> detail;
+    in property <color> state-color: #71d2a6;
+    in property <string> action: "Details";
+    callback clicked;
+
+    height: 126px;
+    horizontal-stretch: 1;
+    background: #192229;
+    border-color: #2b3941;
+    border-width: 1px;
+    border-radius: 12px;
+
+    HorizontalLayout {
+        padding: 14px;
+        spacing: 12px;
+
+        Rectangle {
+            width: 42px;
+            height: 42px;
+            background: #17413e;
+            border-radius: 9px;
+
+            Text {
+                text: root.badge;
+                color: #4adbbf;
+                font-size: 13px;
+                font-weight: 700;
+                horizontal-alignment: center;
+                vertical-alignment: center;
+            }
+        }
+
+        VerticalLayout {
+            spacing: 5px;
+            vertical-stretch: 1;
+
+            Text {
+                text: root.title;
+                color: #e3ecef;
+                font-size: 15px;
+                font-weight: 700;
+            }
+
+            HorizontalLayout {
+                spacing: 8px;
+
+                Text {
+                    text: root.state;
+                    color: root.state-color;
+                    font-size: 13px;
+                    vertical-alignment: center;
+                    horizontal-stretch: 1;
+                    overflow: elide;
+                }
+
+                ActionButton {
+                    label: root.action;
+                    clicked => { root.clicked(); }
+                }
+            }
+
+            Text {
+                text: root.detail;
+                color: #a4b2b8;
+                font-size: 12px;
+                overflow: elide;
+            }
+        }
+    }
+}
+
+component ModuleCard inherits Rectangle {
+    in property <string> badge;
+    in property <string> title;
+    in property <string> detail;
+    callback clicked;
+
+    height: 72px;
+    horizontal-stretch: 1;
+    background: #192229;
+    border-color: #2b3941;
+    border-width: 1px;
+    border-radius: 10px;
+
+    HorizontalLayout {
+        padding: 11px;
+        spacing: 11px;
+
+        Rectangle {
+            width: 40px;
+            height: 40px;
+            background: #17413e;
+            border-radius: 8px;
+
+            Text {
+                text: root.badge;
+                color: #4adbbf;
+                font-size: 11px;
+                font-weight: 700;
+                horizontal-alignment: center;
+                vertical-alignment: center;
+            }
+        }
+
+        VerticalLayout {
+            spacing: 3px;
+            alignment: center;
+            horizontal-stretch: 1;
+
+            Text {
+                text: root.title;
+                color: #e3ecef;
+                font-size: 14px;
+                font-weight: 700;
+                overflow: elide;
+            }
+
+            Text {
+                text: root.detail;
+                color: #a4b2b8;
+                font-size: 12px;
+                overflow: elide;
+            }
+        }
+
+        Text {
+            text: "›";
+            color: #a4b2b8;
+            font-size: 22px;
+            vertical-alignment: center;
+        }
+    }
+
+    TouchArea {
+        clicked => { root.clicked(); }
+    }
+}
+
+component OverviewPage inherits VerticalLayout {
+    in property <string> vpn-state;
+    in property <string> vpn-detail;
+    in property <string> proxy-state;
+    in property <string> proxy-detail;
+    in property <[string]> recent-logs;
+    in property <string> notice;
+    callback open-vpn;
+    callback open-browser;
+    callback open-projects;
+    callback open-settings;
+
+    padding: 26px;
+    spacing: 16px;
+    alignment: start;
+
+    HorizontalLayout {
+        height: 58px;
+        spacing: 16px;
+
+        VerticalLayout {
+            spacing: 2px;
+
+            Text {
+                text: "My Workspace";
+                color: #e3ecef;
+                font-size: 26px;
+                font-weight: 700;
+            }
+
+            Text {
+                text: "Personal OS — your local productivity workspace";
+                color: #a4b2b8;
+                font-size: 14px;
+            }
+        }
+
+        Rectangle {
+            background: transparent;
+            horizontal-stretch: 1;
+        }
+
+        Text {
+            text: "VPN · Proxy · Chrome Dev";
+            color: #a4b2b8;
+            font-size: 12px;
+            vertical-alignment: center;
+        }
+    }
+
+    HorizontalLayout {
+        spacing: 12px;
+
+        StatusCard {
+            badge: "VPN";
+            title: "Company VPN";
+            state: root.vpn-state;
+            detail: root.vpn-detail;
+            state-color: root.vpn-state == "Connected" ? #71d2a6 : (root.vpn-state == "Interrupted" ? #f18484 : #a4b2b8);
+            clicked => { root.open-vpn(); }
+        }
+
+        StatusCard {
+            badge: "NET";
+            title: "Proxy diagnostics";
+            state: root.proxy-state;
+            detail: root.proxy-detail;
+            state-color: root.proxy-state == "3/3 local checks passed" ? #71d2a6 : (root.proxy-state == "Not checked" ? #a4b2b8 : #eabb69);
+            clicked => { root.open-vpn(); }
+        }
+
+        StatusCard {
+            badge: "DEV";
+            title: "Chrome Dev";
+            state: "Launch on demand";
+            detail: "C:\\chrome-dev · web security disabled";
+            state-color: #4adbbf;
+            action: "Open";
+            clicked => { root.open-browser(); }
+        }
+
+        StatusCard {
+            badge: "PRJ";
+            title: "Project Workspace";
+            state: "Open local folders";
+            detail: "F:\\Projects";
+            state-color: #4adbbf;
+            action: "Open";
+            clicked => { root.open-projects(); }
+        }
+    }
+
+    HorizontalLayout {
+        spacing: 10px;
+
+        Text {
+            text: "Functional Modules";
+            color: #e3ecef;
+            font-size: 21px;
+            font-weight: 700;
+        }
+
+        Text {
+            text: "Open a workspace tool";
+            color: #a4b2b8;
+            font-size: 12px;
+            vertical-alignment: center;
+        }
+    }
+
+    HorizontalLayout {
+        spacing: 12px;
+
+        ModuleCard {
+            badge: "VPN";
+            title: "VPN Manager";
+            detail: "Manage the WSL tunnel and local checks";
+            clicked => { root.open-vpn(); }
+        }
+
+        ModuleCard {
+            badge: "NET";
+            title: "Proxy Diagnostics";
+            detail: "Check tun0, Tinyproxy, and localhost";
+            clicked => { root.open-vpn(); }
+        }
+
+        ModuleCard {
+            badge: "DEV";
+            title: "Chrome Dev";
+            detail: "Launch the isolated development profile";
+            clicked => { root.open-browser(); }
+        }
+    }
+
+    HorizontalLayout {
+        spacing: 12px;
+
+        ModuleCard {
+            badge: "PRJ";
+            title: "Project Workspace";
+            detail: "Open local folders in Explorer or VS Code";
+            clicked => { root.open-projects(); }
+        }
+
+        ModuleCard {
+            badge: "CFG";
+            title: "Settings";
+            detail: "Manage WSL profile and credentials";
+            clicked => { root.open-settings(); }
+        }
+    }
+
+    Rectangle {
+        vertical-stretch: 1;
+        background: #192229;
+        border-color: #2b3941;
+        border-width: 1px;
+        border-radius: 12px;
+
+        VerticalLayout {
+            padding: 14px;
+            spacing: 8px;
+
+            HorizontalLayout {
+                Text {
+                    text: "Recent Activity";
+                    color: #e3ecef;
+                    font-size: 16px;
+                    font-weight: 700;
+                }
+
+                Rectangle {
+                    background: transparent;
+                    horizontal-stretch: 1;
+                }
+
+                ActionButton {
+                    label: "View connection log";
+                    clicked => { root.open-vpn(); }
+                }
+            }
+
+            if root.recent-logs.length == 0: Text {
+                text: "No connection events yet.";
+                color: #a4b2b8;
+                font-size: 13px;
+                vertical-stretch: 1;
+                vertical-alignment: center;
+            }
+            for entry in root.recent-logs: Text {
+                text: entry;
+                color: #a4b2b8;
+                font-size: 12px;
+                overflow: elide;
+            }
+            Rectangle {
+                height: 1px;
+                background: transparent;
+                vertical-stretch: 1;
+            }
+        }
+    }
+
+    if root.notice != "": Text {
+        text: root.notice;
+        color: #eabb69;
+        font-size: 13px;
+        wrap: word-wrap;
+    }
+    Rectangle {
+        height: 1px;
+        background: transparent;
+        vertical-stretch: 1;
+    }
+}
+
+component VpnPage inherits VerticalLayout {
+    in property <string> state;
+    in property <string> distro;
+    in property <string> tunnel-status;
+    in property <string> proxy-status;
+    in property <string> port-status;
+    in property <[string]> logs;
+    in property <string> notice;
+    in property <bool> busy;
+    in property <bool> starting;
+    in property <bool> stopping;
+    callback connect;
+    callback disconnect;
+
+    padding: 26px;
+    spacing: 16px;
+    alignment: start;
+
+    Text {
+        text: "Network & VPN";
+        color: #e3ecef;
+        font-size: 26px;
+        font-weight: 700;
+    }
+
+    Text {
+        text: "Manage the WSL tunnel and inspect local proxy services.";
+        color: #a4b2b8;
+        font-size: 14px;
+    }
+
+    Rectangle {
+        height: 142px;
+        background: #192229;
+        border-color: #2b3941;
+        border-width: 1px;
+        border-radius: 12px;
+
+        VerticalLayout {
+            padding: 18px;
+            spacing: 10px;
+
+            HorizontalLayout {
+                VerticalLayout {
+                    spacing: 5px;
+
+                    Text {
+                        text: "Connection status";
+                        color: #a4b2b8;
+                        font-size: 12px;
+                    }
+
+                    Text {
+                        text: root.state;
+                        color: root.state == "Connected" ? #71d2a6 : (root.state == "Interrupted" ? #f18484 : #a4b2b8);
+                        font-size: 19px;
+                        font-weight: 700;
+                    }
+                }
+
+                Rectangle {
+                    background: transparent;
+                    horizontal-stretch: 1;
+                }
+
+                ActionButton {
+                    label: root.stopping ? "Stopping…" : "Disconnect";
+                    enabled: root.busy && !root.starting && !root.stopping;
+                    clicked => { root.disconnect(); }
+                }
+
+                ActionButton {
+                    label: root.starting ? "Starting…" : "Connect";
+                    primary: true;
+                    enabled: !root.busy && !root.starting && !root.stopping;
+                    clicked => { root.connect(); }
+                }
+            }
+
+            Text {
+                text: "Managed WSL session · " + root.distro;
+                color: #a4b2b8;
+                font-size: 13px;
+            }
+
+            Text {
+                text: "VPN state is based on the managed OpenVPN session.";
+                color: #a4b2b8;
+                font-size: 12px;
+            }
+        }
+    }
+
+    Text {
+        text: "Local health checks";
+        color: #e3ecef;
+        font-size: 18px;
+        font-weight: 700;
+    }
+
+    Rectangle {
+        height: 112px;
+        background: #192229;
+        border-color: #2b3941;
+        border-width: 1px;
+        border-radius: 12px;
+
+        VerticalLayout {
+            padding: 16px;
+            spacing: 8px;
+
+            HorizontalLayout {
+                Text {
+                    text: "VPN tunnel (tun0)";
+                    color: #e3ecef;
+                    horizontal-stretch: 1;
+                }
+
+                Text {
+                    text: root.tunnel-status;
+                    color: root.tunnel-status == "Available" ? #71d2a6 : (root.tunnel-status == "Unavailable" ? #f18484 : #a4b2b8);
+                }
+            }
+
+            HorizontalLayout {
+                Text {
+                    text: "Tinyproxy service";
+                    color: #e3ecef;
+                    horizontal-stretch: 1;
+                }
+
+                Text {
+                    text: root.proxy-status;
+                    color: root.proxy-status == "Available" ? #71d2a6 : (root.proxy-status == "Unavailable" ? #f18484 : #a4b2b8);
+                }
+            }
+
+            HorizontalLayout {
+                Text {
+                    text: "Windows proxy port";
+                    color: #e3ecef;
+                    horizontal-stretch: 1;
+                }
+
+                Text {
+                    text: root.port-status;
+                    color: root.port-status == "Available" ? #71d2a6 : (root.port-status == "Unavailable" ? #f18484 : #a4b2b8);
+                }
+            }
+        }
+    }
+
+    Text {
+        text: "These checks are local. Internal network access is not tested.";
+        color: #a4b2b8;
+        font-size: 12px;
+    }
+
+    Text {
+        text: "Connection log";
+        color: #e3ecef;
+        font-size: 18px;
+        font-weight: 700;
+    }
+
+    ListView {
+        height: 220px;
+        for line in root.logs: Text {
+            text: line;
+            color: #bdc9cd;
+            font-family: "Consolas";
+            font-size: 12px;
+        }
+    }
+
+    if root.notice != "": Text {
+        text: root.notice;
+        color: #eabb69;
+        font-size: 13px;
+        wrap: word-wrap;
+    }
+    Rectangle {
+        height: 1px;
+        background: transparent;
+        vertical-stretch: 1;
+    }
+}
+
+component ChromePage inherits VerticalLayout {
+    in property <string> notice;
+    callback open-chrome;
+
+    padding: 26px;
+    spacing: 16px;
+    alignment: start;
+
+    Text {
+        text: "Chrome Dev";
+        color: #e3ecef;
+        font-size: 26px;
+        font-weight: 700;
+    }
+
+    Text {
+        text: "Open the separate development browser profile on demand.";
+        color: #a4b2b8;
+        font-size: 14px;
+    }
+
+    Rectangle {
+        height: 172px;
+        background: #192229;
+        border-color: #2b3941;
+        border-width: 1px;
+        border-radius: 12px;
+
+        VerticalLayout {
+            padding: 20px;
+            spacing: 12px;
+
+            Text {
+                text: "Development profile";
+                color: #e3ecef;
+                font-size: 17px;
+                font-weight: 700;
+            }
+
+            Text {
+                text: "Uses the dedicated C:\\chrome-dev profile.";
+                color: #a4b2b8;
+                font-size: 13px;
+            }
+
+            HorizontalLayout {
+                ActionButton {
+                    label: "Open Chrome Dev";
+                    primary: true;
+                    clicked => { root.open-chrome(); }
+                }
+
+                Rectangle {
+                    background: transparent;
+                    horizontal-stretch: 1;
+                }
+            }
+
+            Text {
+                text: "Web security is disabled. Use this profile only for development.";
+                color: #eabb69;
+                font-size: 12px;
+            }
+        }
+    }
+
+    if root.notice != "": Text {
+        text: root.notice;
+        color: #eabb69;
+        font-size: 13px;
+        wrap: word-wrap;
+    }
+    Rectangle {
+        height: 1px;
+        background: transparent;
+        vertical-stretch: 1;
+    }
+}
+
+component ProjectsPage inherits VerticalLayout {
+    in property <[ProjectEntry]> projects;
+    in property <string> notice;
+    callback refresh;
+    callback open-project(int, bool);
+
+    padding: 26px;
+    spacing: 16px;
+    alignment: start;
+
+    HorizontalLayout {
+        spacing: 12px;
+
+        VerticalLayout {
+            spacing: 3px;
+
+            Text {
+                text: "Projects";
+                color: #e3ecef;
+                font-size: 26px;
+                font-weight: 700;
+            }
+
+            Text {
+                text: "Folders in F:\\Projects";
+                color: #a4b2b8;
+                font-size: 14px;
+            }
+        }
+
+        Rectangle {
+            background: transparent;
+            horizontal-stretch: 1;
+        }
+
+        ActionButton {
+            label: "Refresh";
+            clicked => { root.refresh(); }
+        }
+    }
+
+    Rectangle {
+        background: #192229;
+        border-color: #2b3941;
+        border-width: 1px;
+        border-radius: 12px;
+
+        VerticalLayout {
+            padding: 16px;
+            spacing: 10px;
+            if root.projects.length == 0: Text {
+                text: "No project folders found. Select Refresh to check F:\\Projects.";
+                color: #a4b2b8;
+                font-size: 13px;
+            }
+            for project in root.projects: Rectangle {
+                height: 62px;
+                background: #151e24;
+                border-color: #2b3941;
+                border-width: 1px;
+                border-radius: 8px;
+
+                HorizontalLayout {
+                    padding: 10px;
+                    spacing: 12px;
+
+                    VerticalLayout {
+                        spacing: 4px;
+                        horizontal-stretch: 1;
+
+                        Text {
+                            text: project.name;
+                            color: #e3ecef;
+                            font-size: 14px;
+                            font-weight: 700;
+                            overflow: elide;
+                        }
+
+                        Text {
+                            text: project.path;
+                            color: #a4b2b8;
+                            font-size: 12px;
+                            overflow: elide;
+                        }
+                    }
+
+                    ActionButton {
+                        label: "Explorer";
+                        clicked => { root.open-project(project.index, false); }
+                    }
+
+                    ActionButton {
+                        label: "VS Code";
+                        clicked => { root.open-project(project.index, true); }
+                    }
+                }
+            }
+        }
+    }
+
+    if root.notice != "": Text {
+        text: root.notice;
+        color: #eabb69;
+        font-size: 13px;
+        wrap: word-wrap;
+    }
+    Rectangle {
+        height: 1px;
+        background: transparent;
+        vertical-stretch: 1;
+    }
+}
+
+component SettingsPage inherits VerticalLayout {
+    in-out property <string> distro;
+    in-out property <string> profile;
+    in-out property <string> username;
+    in-out property <bool> auto-connect;
+    in property <bool> actions-enabled;
+    in property <string> notice;
+    callback save-settings(string, string, string, string, bool);
+    callback delete-password;
+
+    padding: 26px;
+    spacing: 14px;
+    alignment: start;
+
+    Text {
+        text: "Settings";
+        color: #e3ecef;
+        font-size: 26px;
+        font-weight: 700;
+    }
+
+    Text {
+        text: "Choose the WSL profile and manage saved credentials.";
+        color: #a4b2b8;
+        font-size: 14px;
+    }
+
+    Rectangle {
+        background: #192229;
+        border-color: #2b3941;
+        border-width: 1px;
+        border-radius: 12px;
+
+        VerticalLayout {
+            padding: 18px;
+            spacing: 7px;
+
+            Text {
+                text: "WSL distribution";
+                color: #a4b2b8;
+                font-size: 12px;
+            }
+
+            LineEdit {
+                text <=> root.distro;
+                placeholder-text: "Ubuntu-24.04";
+                enabled: root.actions-enabled;
+            }
+
+            Text {
+                text: "Trusted Linux .ovpn path";
+                color: #a4b2b8;
+                font-size: 12px;
+            }
+
+            LineEdit {
+                text <=> root.profile;
+                placeholder-text: "/home/user/vpn/company.ovpn";
+                enabled: root.actions-enabled;
+            }
+
+            Text {
+                text: "VPN username";
+                color: #a4b2b8;
+                font-size: 12px;
+            }
+
+            LineEdit {
+                text <=> root.username;
+                placeholder-text: "Username";
+                enabled: root.actions-enabled;
+            }
+
+            Text {
+                text: "Password";
+                color: #a4b2b8;
+                font-size: 12px;
+            }
+
+            password-input := LineEdit {
+                input-type: password;
+                placeholder-text: "Leave blank to keep the saved password";
+                enabled: root.actions-enabled;
+            }
+
+            CheckBox {
+                text: "Connect automatically when app opens";
+                checked <=> root.auto-connect;
+                enabled: root.actions-enabled;
+            }
+
+            HorizontalLayout {
+                spacing: 10px;
+
+                ActionButton {
+                    label: "Save settings";
+                    primary: true;
+                    enabled: root.actions-enabled;
+                    clicked => {
+                        root.save-settings(root.distro, root.profile, root.username, password-input.text, root.auto-connect);
+                        password-input.text = "";
+                    }
+                }
+
+                ActionButton {
+                    label: "Delete saved password";
+                    enabled: root.actions-enabled;
+                    clicked => {
+                        password-input.text = "";
+                        root.delete-password();
+                    }
+                }
+            }
+        }
+    }
+
+    if root.notice != "": Text {
+        text: root.notice;
+        color: #eabb69;
+        font-size: 13px;
+        wrap: word-wrap;
+    }
+    Rectangle {
+        height: 1px;
+        background: transparent;
+        vertical-stretch: 1;
+    }
+}
+
+export component MainWindow inherits Window {
+    title: "Personal Manager";
+    icon: @image-url("app-icon.png");
+    no-frame: true;
+    resize-border-width: 6px;
+    preferred-width: 1380px;
+    preferred-height: 900px;
+    min-width: 980px;
+    min-height: 640px;
+    background: #0d1217;
+
+    in-out property <string> page: "overview";
+    in property <string> version;
+    in property <string> vpn-state;
+    in property <string> vpn-detail;
+    in property <string> proxy-state;
+    in property <string> proxy-detail;
+    in property <[string]> recent-logs;
+    in property <string> tunnel-status;
+    in property <string> proxy-health-status;
+    in property <string> port-status;
+    in property <[string]> logs;
+    in property <[ProjectEntry]> projects;
+    in-out property <string> distro;
+    in-out property <string> profile;
+    in-out property <string> username;
+    in-out property <bool> auto-connect;
+    in property <bool> busy;
+    in property <bool> starting;
+    in property <bool> stopping;
+    in property <string> notice;
+
+    callback navigate(string);
+    callback connect;
+    callback disconnect;
+    callback open-chrome;
+    callback save-settings(string, string, string, string, bool);
+    callback delete-password;
+    callback refresh-projects;
+    callback open-project(int, bool);
+
+    VerticalLayout {
+        spacing: 0px;
+
+        Rectangle {
+            height: 60px;
+            background: #131b21;
+            border-color: #2b3941;
+            border-width: 1px;
+
+            WindowMoveArea {
+                HorizontalLayout {
+                    padding-left: 18px;
+                    padding-right: 12px;
+                    spacing: 12px;
+
+                    Image {
+                        source: @image-url("app-icon.png");
+                        width: 34px;
+                        height: 34px;
+                        cross-axis-self-alignment: center;
+                    }
+
+                    VerticalLayout {
+                        spacing: 1px;
+                        alignment: center;
+
+                        Text {
+                            text: "Personal Manager";
+                            color: #e3ecef;
+                            font-size: 14px;
+                            font-weight: 700;
+                        }
+
+                        Text {
+                            text: "Personal OS";
+                            color: #a4b2b8;
+                            font-size: 11px;
+                        }
+                    }
+
+                    Rectangle {
+                        background: transparent;
+                        horizontal-stretch: 1;
+                    }
+
+                    Text {
+                        text: "Local workspace";
+                        color: #a4b2b8;
+                        font-size: 12px;
+                        vertical-alignment: center;
+                    }
+
+                    Text {
+                        text: root.version;
+                        color: #a4b2b8;
+                        font-size: 12px;
+                        vertical-alignment: center;
+                    }
+
+                    ActionButton {
+                        label: "Settings";
+                        clicked => { root.navigate("settings"); }
+                        cross-axis-self-alignment: center;
+                    }
+
+                    WindowControl {
+                        glyph: "—";
+                        clicked => { root.minimized = true; }
+                        cross-axis-self-alignment: center;
+                    }
+
+                    WindowControl {
+                        glyph: root.maximized ? "❐" : "□";
+                        clicked => { root.maximized = !root.maximized; }
+                        cross-axis-self-alignment: center;
+                    }
+
+                    WindowControl {
+                        glyph: "×";
+                        danger: true;
+                        clicked => { root.close(); }
+                        cross-axis-self-alignment: center;
+                    }
+                }
+            }
+        }
+
+        HorizontalLayout {
+            vertical-stretch: 1;
+
+            Rectangle {
+                width: 236px;
+                background: #131b21;
+
+                VerticalLayout {
+                    padding-left: 12px;
+                    padding-right: 12px;
+                    padding-top: 18px;
+                    spacing: 6px;
+
+                    NavItem {
+                        badge: "⌂";
+                        label: "Overview";
+                        selected: root.page == "overview";
+                        clicked => { root.navigate("overview"); }
+                    }
+
+                    Text {
+                        text: "WORKSPACE";
+                        color: #82939a;
+                        font-size: 10px;
+                        font-weight: 700;
+                        height: 28px;
+                        vertical-alignment: bottom;
+                    }
+
+                    NavItem {
+                        badge: "PRJ";
+                        label: "Projects";
+                        selected: root.page == "projects";
+                        clicked => { root.navigate("projects"); }
+                    }
+
+                    Text {
+                        text: "DEVELOPER";
+                        color: #82939a;
+                        font-size: 10px;
+                        font-weight: 700;
+                        height: 28px;
+                        vertical-alignment: bottom;
+                    }
+
+                    NavItem {
+                        badge: "VPN";
+                        label: "Network & VPN";
+                        selected: root.page == "vpn";
+                        clicked => { root.navigate("vpn"); }
+                    }
+
+                    NavItem {
+                        badge: "DEV";
+                        label: "Browsers";
+                        selected: root.page == "browser";
+                        clicked => { root.navigate("browser"); }
+                    }
+
+                    Rectangle {
+                        background: transparent;
+                        vertical-stretch: 1;
+                    }
+
+                    NavItem {
+                        badge: "⚙";
+                        label: "Settings";
+                        selected: root.page == "settings";
+                        clicked => { root.navigate("settings"); }
+                    }
+                }
+            }
+
+            ScrollView {
+                horizontal-stretch: 1;
+                vertical-stretch: 1;
+                if root.page == "overview": OverviewPage {
+                    vpn-state: root.vpn-state;
+                    vpn-detail: root.vpn-detail;
+                    proxy-state: root.proxy-state;
+                    proxy-detail: root.proxy-detail;
+                    recent-logs: root.recent-logs;
+                    notice: root.notice;
+                    open-vpn => { root.navigate("vpn"); }
+                    open-browser => { root.open-chrome(); }
+                    open-projects => { root.navigate("projects"); }
+                    open-settings => { root.navigate("settings"); }
+                }
+                if root.page == "vpn": VpnPage {
+                    state: root.vpn-state;
+                    distro: root.distro;
+                    tunnel-status: root.tunnel-status;
+                    proxy-status: root.proxy-health-status;
+                    port-status: root.port-status;
+                    logs: root.logs;
+                    notice: root.notice;
+                    busy: root.busy;
+                    starting: root.starting;
+                    stopping: root.stopping;
+                    connect => { root.connect(); }
+                    disconnect => { root.disconnect(); }
+                }
+                if root.page == "browser": ChromePage {
+                    notice: root.notice;
+                    open-chrome => { root.open-chrome(); }
+                }
+                if root.page == "projects": ProjectsPage {
+                    projects: root.projects;
+                    notice: root.notice;
+                    refresh => { root.refresh-projects(); }
+                    open-project(index, editor) => { root.open-project(index, editor); }
+                }
+                if root.page == "settings": SettingsPage {
+                    distro <=> root.distro;
+                    profile <=> root.profile;
+                    username <=> root.username;
+                    auto-connect <=> root.auto-connect;
+                    actions-enabled: !root.busy && !root.stopping;
+                    notice: root.notice;
+                    save-settings(distro, profile, username, password, auto) => { root.save-settings(distro, profile, username, password, auto); }
+                    delete-password => { root.delete-password(); }
+                }
+            }
+        }
+
+        Rectangle {
+            height: 34px;
+            background: #131b21;
+            border-color: #2b3941;
+            border-width: 1px;
+
+            HorizontalLayout {
+                padding-left: 18px;
+                padding-right: 18px;
+                spacing: 10px;
+
+                Text {
+                    text: "●";
+                    color: #38d8b4;
+                    font-size: 12px;
+                    vertical-alignment: center;
+                }
+
+                Text {
+                    text: "Local app ready";
+                    color: #e3ecef;
+                    font-size: 12px;
+                    vertical-alignment: center;
+                }
+
+                Text {
+                    text: "·";
+                    color: #64757c;
+                    vertical-alignment: center;
+                }
+
+                Text {
+                    text: "Proxy checks are local; internal network access is not tested";
+                    color: #a4b2b8;
+                    font-size: 12px;
+                    vertical-alignment: center;
+                }
+
+                Rectangle {
+                    background: transparent;
+                    horizontal-stretch: 1;
+                }
+
+                Text {
+                    text: root.version;
+                    color: #a4b2b8;
+                    font-size: 12px;
+                    vertical-alignment: center;
+                }
+            }
+        }
+    }
+}

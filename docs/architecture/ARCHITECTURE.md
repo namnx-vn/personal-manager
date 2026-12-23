@@ -1,30 +1,30 @@
 # Architecture
 
-**Status:** Approved baseline, version 1.0. The user authorized implementation of the full architecture prompt on 2026-12-18.
+**Status:** Approved baseline, version 1.1. ADR-0002 was approved by the user on 2026-12-22 to replace eframe/egui with Slint.
 
 ## Purpose and runtime
 
-Personal Manager is a local Windows desktop app written in Rust 2021 with eframe/egui. Its current managed network feature invokes OpenVPN and Tinyproxy through WSL2. Chrome Dev is an opt-in launcher. This baseline preserves the desktop framework, settings format, credential backend, process behavior, and network policy unless a separately approved change says otherwise.
+Personal Manager is a local Windows desktop app written in Rust 2021 with Slint. Its current managed network feature invokes OpenVPN and Tinyproxy through WSL2. Chrome Dev is an opt-in launcher. ADR-0002 replaces eframe/egui with Slint while preserving the settings format, credential backend, process behavior, and network policy.
 
 The repository is a modular monolith in one Cargo package. Feature ownership is expressed with private Rust modules. A new crate is added only when a concrete independent boundary justifies it; the target directory list is a map of ownership, not a list of empty crates.
 
 ## Layers and ownership
 
-- **Desktop application (`src/app`)** owns the eframe lifecycle, application state, event handling, thin presentation orchestration, and the composition root.
+- **Desktop application (`src/app`)** owns the Slint lifecycle, application state, event handling, thin presentation orchestration, and the composition root.
 - **Features (`src/features`)** own capability-specific rules, use cases, contracts, and UI-independent events. Network owns VPN lifecycle and proxy diagnostics. Browser owns the existing Chrome Dev action.
 - **Platform (`src/platform`)** owns process primitives and Windows/WSL command construction.
 - **Core (`src/core`)** owns the shared cancellation token used by app orchestration and the process adapter.
 - **Settings (`src/settings`)** owns the existing JSON configuration model and persistence adapter.
 - **Security (`src/security`)** owns Windows Credential Manager access and secret-memory handling.
-- **UI (`src/app/ui/`)** owns eframe drawing and user input. `components.rs`, `pages.rs`, and `theme.rs` keep presentation parts separate. UI code calls app actions; it does not construct infrastructure or execute shell text.
+- **UI (`src/app/ui.rs`, `ui/`)** owns Slint rendering and user input. `ui/app-window.slint` defines the window and visual components; the Rust UI controller maps callbacks and state to existing app actions. UI code does not construct infrastructure or execute shell text.
 
 Network is a complex feature and uses `domain`, `application`, and `infrastructure` submodules. The domain owns typed connection state and health values. Application owns the feature port. Infrastructure implements it with WSL and platform facilities. Browser and settings remain flatter because additional layers would not currently add a useful boundary.
 
 ## Dependency direction
 
-The composition root constructs settings, credential, network, and browser adapters and injects their application ports. Domain code has no operating-system, shell, eframe, storage, or credential dependency. Infrastructure implements application-owned ports. UI depends on app-facing types and actions.
+The composition root constructs settings, credential, network, browser, and project adapters and injects their application ports. Domain code has no operating-system, shell, Slint, storage, or credential dependency. Infrastructure implements application-owned ports. UI depends on app-facing types and actions.
 
-No Tauri, frontend application, database, cloud service, or general plugin/event bus is part of the current architecture. The internal event channel remains specific to the Network feature.
+No Tauri, web frontend, database, cloud service, or general plugin/event bus is part of the current architecture. The internal event channel remains specific to the Network feature. Slint callbacks stay in the app UI controller; worker events are applied on the Slint event-loop thread.
 
 ## Process and security boundary
 

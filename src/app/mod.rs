@@ -6,12 +6,16 @@ use crate::{
     features::{
         browser::BrowserPort,
         network::{ConnectionState, NetworkEvent, NetworkHealth, NetworkPort},
+        projects::{ProjectEditor, ProjectFolder, ProjectsPort},
     },
     security::CredentialPort,
     settings::{Config, SettingsPort},
 };
-use eframe::egui;
-use std::{sync::mpsc, time::Instant};
+use std::{
+    sync::{mpsc, Arc},
+    thread,
+    time::Instant,
+};
 use zeroize::Zeroizing;
 
 #[derive(Clone, Copy, PartialEq, Eq)]
@@ -20,6 +24,14 @@ enum Page {
     Vpn,
     ChromeDev,
     Settings,
+    Projects,
+}
+
+enum AppEvent {
+    ConnectFinished {
+        distro: String,
+        result: Result<(), String>,
+    },
 }
 
 pub(crate) struct App {
@@ -30,7 +42,10 @@ pub(crate) struct App {
     log: Vec<crate::features::network::NetworkLogEntry>,
     tx: mpsc::Sender<NetworkEvent>,
     rx: mpsc::Receiver<NetworkEvent>,
+    app_tx: mpsc::Sender<AppEvent>,
+    app_rx: mpsc::Receiver<AppEvent>,
     busy: bool,
+    starting: bool,
     stopping: bool,
     active_distro: String,
     notice: String,
@@ -38,21 +53,25 @@ pub(crate) struct App {
     checking: bool,
     last_check: Instant,
     check_cancellation: CancellationToken,
-    settings: Box<dyn SettingsPort>,
-    credentials: Box<dyn CredentialPort>,
-    network: Box<dyn NetworkPort>,
+    settings: Arc<dyn SettingsPort>,
+    credentials: Arc<dyn CredentialPort>,
+    network: Arc<dyn NetworkPort>,
     browser: Box<dyn BrowserPort>,
+    projects: Box<dyn ProjectsPort>,
+    project_folders: Vec<ProjectFolder>,
 }
 
 impl App {
     pub(crate) fn new(
-        settings: Box<dyn SettingsPort>,
-        credentials: Box<dyn CredentialPort>,
-        network: Box<dyn NetworkPort>,
+        settings: Arc<dyn SettingsPort>,
+        credentials: Arc<dyn CredentialPort>,
+        network: Arc<dyn NetworkPort>,
         browser: Box<dyn BrowserPort>,
+        projects: Box<dyn ProjectsPort>,
     ) -> Self {
         let cfg = settings.load();
         let (tx, rx) = mpsc::channel();
+        let (app_tx, app_rx) = mpsc::channel();
         let mut app = Self {
             cfg,
             password: Zeroizing::new(String::new()),
@@ -61,7 +80,10 @@ impl App {
             log: vec![],
             tx,
             rx,
+            app_tx,
+            app_rx,
             busy: false,
+            starting: false,
             stopping: false,
             active_distro: String::new(),
             notice: String::new(),
@@ -73,6 +95,8 @@ impl App {
             credentials,
             network,
             browser,
+            projects,
+            project_folders: Vec::new(),
         };
         if app.cfg.auto {
             app.connect();
@@ -88,41 +112,67 @@ impl App {
     }
 
     fn connect(&mut self) {
-        if self.busy || self.stopping {
+        if self.busy || self.stopping || self.starting {
             return;
         }
-        let result = (|| -> Result<(), String> {
-            if self.cfg.username.trim().is_empty()
-                || self.cfg.distro.trim().is_empty()
-                || self.cfg.profile.trim().is_empty()
-                || self.cfg.profile.contains("REPLACE_ME")
-            {
-                return Err("Set username and Linux profile path first".into());
-            }
-            self.save()?;
-            let password = Zeroizing::new(self.credentials.get_password()?);
-            if password.contains(&['\n', '\r', '\0'][..])
-                || self.cfg.username.contains(&['\n', '\r', '\0'][..])
-            {
-                return Err("Newlines and NUL bytes in credentials are unsupported".into());
-            }
-            self.network
-                .connect(
-                    &self.cfg.distro,
-                    &self.cfg.profile,
-                    &self.cfg.username,
-                    password.as_str(),
-                    self.tx.clone(),
-                )
-                .map_err(|error| error.to_string())?;
-            self.active_distro = self.cfg.distro.clone();
-            self.health = None;
-            self.busy = true;
-            self.state = ConnectionState::Connecting;
-            Ok(())
-        })();
+        if self.cfg.username.trim().is_empty()
+            || self.cfg.distro.trim().is_empty()
+            || self.cfg.profile.trim().is_empty()
+            || self.cfg.profile.contains("REPLACE_ME")
+        {
+            self.notice = "Set username and Linux profile path first".into();
+            return;
+        }
+        if self.cfg.username.contains(&['\n', '\r', '\0'][..]) {
+            self.notice = "Newlines and NUL bytes in credentials are unsupported".into();
+            return;
+        }
+
+        let settings = Arc::clone(&self.settings);
+        let credentials = Arc::clone(&self.credentials);
+        let network = Arc::clone(&self.network);
+        let config = self.cfg.clone();
+        let password = Zeroizing::new(std::mem::take(&mut *self.password));
+        let network_events = self.tx.clone();
+        let app_events = self.app_tx.clone();
+        let distro = config.distro.clone();
+        self.health = None;
+        self.busy = true;
+        self.starting = true;
+        self.state = ConnectionState::Connecting;
+        self.notice.clear();
+
+        let result = thread::Builder::new()
+            .name("personal-manager-connect".into())
+            .spawn(move || {
+                let result = (|| -> Result<(), String> {
+                    let mut password = password;
+                    if !password.is_empty() {
+                        credentials.save_password(&mut password)?;
+                    }
+                    settings.save(&config)?;
+                    let stored_password = Zeroizing::new(credentials.get_password()?);
+                    if stored_password.contains(&['\n', '\r', '\0'][..]) {
+                        return Err("Newlines and NUL bytes in credentials are unsupported".into());
+                    }
+                    network
+                        .connect(
+                            &config.distro,
+                            &config.profile,
+                            &config.username,
+                            stored_password.as_str(),
+                            network_events,
+                        )
+                        .map_err(|error| error.to_string())
+                })();
+                let _ = app_events.send(AppEvent::ConnectFinished { distro, result });
+            });
+
         if let Err(error) = result {
-            self.notice = error;
+            self.starting = false;
+            self.busy = false;
+            self.state = ConnectionState::Disconnected;
+            self.notice = format!("Could not start connection worker: {error}");
         }
     }
 
@@ -141,7 +191,7 @@ impl App {
     }
 
     fn stop(&mut self) {
-        if self.stopping {
+        if self.stopping || self.starting {
             return;
         }
         self.stopping = true;
@@ -162,8 +212,45 @@ impl App {
         };
     }
 
-    fn update_events(&mut self) {
+    fn load_projects(&mut self) {
+        match self.projects.list_projects() {
+            Ok(projects) => {
+                self.project_folders = projects;
+                self.notice.clear();
+            }
+            Err(error) => self.notice = error,
+        }
+    }
+
+    fn open_project(&mut self, index: usize, editor: ProjectEditor) {
+        if let Some(project) = self.project_folders.get(index) {
+            if let Err(error) = self.projects.open_project(&project.path, editor) {
+                self.notice = error;
+            }
+        }
+    }
+
+    fn update_events(&mut self) -> bool {
+        let mut changed = false;
+        while let Ok(event) = self.app_rx.try_recv() {
+            changed = true;
+            match event {
+                AppEvent::ConnectFinished { distro, result } => {
+                    self.starting = false;
+                    match result {
+                        Ok(()) => self.active_distro = distro,
+                        Err(error) => {
+                            self.busy = false;
+                            self.state = ConnectionState::Disconnected;
+                            self.health = None;
+                            self.notice = error;
+                        }
+                    }
+                }
+            }
+        }
         while let Ok(event) = self.rx.try_recv() {
+            changed = true;
             match event {
                 NetworkEvent::Line(entry) => {
                     self.state.observe_log_line(&entry.message, self.stopping);
@@ -196,42 +283,20 @@ impl App {
                 }
             }
         }
+        changed
     }
 
-    fn render(&mut self, ctx: &egui::Context) {
-        self.update_events();
-        if self.busy && !self.stopping && !self.checking && self.last_check.elapsed().as_secs() >= 3
+    fn update_events_and_checks(&mut self) -> bool {
+        let changed = self.update_events();
+        if self.busy
+            && !self.stopping
+            && !self.starting
+            && !self.checking
+            && self.last_check.elapsed().as_secs() >= 3
         {
             self.check();
         }
-
-        self.show_topbar(ctx);
-        self.show_sidebar(ctx);
-        self.show_statusbar(ctx);
-        egui::CentralPanel::default()
-            .frame(
-                egui::Frame::new()
-                    .fill(ui::BG)
-                    .inner_margin(egui::Margin::symmetric(28, 24)),
-            )
-            .show(ctx, |ui| {
-                egui::ScrollArea::vertical()
-                    .auto_shrink([false, false])
-                    .show(ui, |ui| match self.page {
-                        Page::Overview => self.show_overview_page(ui),
-                        Page::Vpn => self.show_vpn_page(ui),
-                        Page::ChromeDev => self.show_chrome_page(ui),
-                        Page::Settings => self.show_settings_page(ui),
-                    });
-            });
-
-        ctx.request_repaint_after(std::time::Duration::from_millis(250));
-    }
-}
-
-impl eframe::App for App {
-    fn update(&mut self, ctx: &egui::Context, _: &mut eframe::Frame) {
-        self.render(ctx);
+        changed
     }
 }
 
@@ -319,12 +384,29 @@ mod tests {
         }
     }
 
+    struct FakeProjects;
+
+    impl crate::features::projects::ProjectsPort for FakeProjects {
+        fn list_projects(&self) -> Result<Vec<crate::features::projects::ProjectFolder>, String> {
+            Ok(Vec::new())
+        }
+
+        fn open_project(
+            &self,
+            _: &std::path::Path,
+            _: crate::features::projects::ProjectEditor,
+        ) -> Result<(), String> {
+            Ok(())
+        }
+    }
+
     fn test_app(config: Config, network_calls: Arc<AtomicUsize>) -> App {
         App::new(
-            Box::new(FakeSettings(config)),
-            Box::new(FakeCredentials),
-            Box::new(FakeNetwork(network_calls)),
+            Arc::new(FakeSettings(config)),
+            Arc::new(FakeCredentials),
+            Arc::new(FakeNetwork(network_calls)),
             Box::new(FakeBrowser),
+            Box::new(FakeProjects),
         )
     }
 
@@ -348,6 +430,13 @@ mod tests {
         };
         let mut app = test_app(config, Arc::clone(&network_calls));
         app.connect();
+        let deadline = std::time::Instant::now() + std::time::Duration::from_secs(2);
+        while app.starting && std::time::Instant::now() < deadline {
+            app.update_events();
+            std::thread::sleep(std::time::Duration::from_millis(1));
+        }
+        app.update_events();
+        assert!(!app.starting);
         assert_eq!(network_calls.load(Ordering::SeqCst), 1);
         assert!(app.busy);
         assert_eq!(

@@ -1,5 +1,7 @@
 # Architecture assessment and refactoring plan
 
+> Historical record of the initial eframe modularization. ADR-0002 later replaced eframe with Slint; use the current architecture baseline for active UI ownership and dependency rules.
+
 **Status:** RUST-00 complete; architecture approved by the user on 2026-12-18; implementation in progress. Windows/WSL runtime acceptance is not implied by source-level checks.
 
 ## Repository baseline

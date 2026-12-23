@@ -1,6 +1,6 @@
 use zeroize::Zeroize;
 
-pub(crate) trait CredentialPort {
+pub(crate) trait CredentialPort: Send + Sync {
     fn save_password(&self, password: &mut String) -> Result<(), String>;
     fn get_password(&self) -> Result<String, String>;
     fn delete_password(&self) -> Result<(), String>;

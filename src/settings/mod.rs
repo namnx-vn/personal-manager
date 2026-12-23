@@ -1,7 +1,7 @@
 use serde::{Deserialize, Serialize};
 use std::path::PathBuf;
 
-#[derive(Serialize, Deserialize)]
+#[derive(Clone, Serialize, Deserialize)]
 #[serde(default)]
 pub(crate) struct Config {
     pub(crate) distro: String,
@@ -21,7 +21,7 @@ impl Default for Config {
     }
 }
 
-pub(crate) trait SettingsPort {
+pub(crate) trait SettingsPort: Send + Sync {
     fn load(&self) -> Config;
     fn save(&self, config: &Config) -> Result<(), String>;
 }

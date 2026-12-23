@@ -13,7 +13,7 @@ Own managed VPN lifecycle, OpenVPN log interpretation, tunnel/Tinyproxy/loopback
 
 ## Dependencies
 
-Domain must not depend on eframe, WSL, shell, filesystem, credentials, or concrete infrastructure. Infrastructure may depend on the feature port and `src/platform`. Network must not reach into Browser or app UI internals.
+Domain must not depend on Slint, WSL, shell, filesystem, credentials, or concrete infrastructure. Infrastructure may depend on the feature port and `src/platform`. Network must not reach into Browser or app UI internals.
 
 ## Invariants and security
 
